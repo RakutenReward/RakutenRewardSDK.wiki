@@ -10,13 +10,14 @@
 ### SDK(jarファイル　)をプロジェクトにコピーする
 以下ではlibsフォルダーにコピーしています
 
+
 ### build.gradle を修正する
 SDKは Google の appcompat-v7 ライブラリを使用しています。
 
 `
-dependencies {
-   implementation files('libs/rakutenreward-2.3.jar')  
-   implementation 'com.android.support:support-v4:27.0.0'  
+dependencies {    
+   implementation files('libs/rakutenreward-2.3.jar')      
+   implementation 'com.android.support:support-v4:27.0.0'     
 }
 `
  
@@ -27,11 +28,13 @@ gradleに関する記述の詳細は[Gradle ユーザガイド](https://docs.gra
 そのため以下の Google Play Service SDK のご利用をおすすめします。
 
 `
-dependencies {
-    compile 'com.google.android.gms:play-services-ads:xx.x.x'
+dependencies {    
+    compile 'com.google.android.gms:play-services-ads:xx.x.x'    
 }
 `
+
 10以上のバージョンをサポート、Ad SDKの機能をご利用の場合11以上を推奨いたします。
+
 
 ### AndroidManifest.xml の編集
 SDKはインターネットへのアクセスを必要とするため、下記のパーミッションを追記してください。
