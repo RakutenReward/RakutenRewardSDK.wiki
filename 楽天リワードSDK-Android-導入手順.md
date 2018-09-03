@@ -68,3 +68,27 @@ SDKはインターネットへのアクセスを必要とするため、下記�
 
 {YOUR_APPLICATION_KEY}の部分に開発者ポータルで発行したアプリケーションのApp Keyを使用します。
 
+### Proguard の設定
+SDKの一部のコードに対し、ProGuardの例外設定を行う必要があります。
+下記をアプリケーションでご使用のProguard設定ファイル(例: proguard-rules.pro) に追記してください。
+
+```
+# Reward SDK
+-keepattributes *Annotation*
+-keepattributes Signature
+-keep class jp.co.rakuten.reward.rewardsdk.api.** {
+ public <fields>;
+ public <methods>;
+}
+
+-keep public enum jp.co.rakuten.reward.rewardsdk.api.status.** {
+ **[] $VALUES;
+ public *;
+}
+```
+#### 楽天リワードSDKバージョン2.0以上をご利用の方へ
+Google Play Service SDKをご利用でない場合は以下の記述が必要になります。
+```
+-dontwarn jp.co.rakuten.reward.rewardsdk.**
+```
+
