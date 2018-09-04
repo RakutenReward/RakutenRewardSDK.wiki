@@ -274,10 +274,16 @@ rakutenADInterstitial.loadAd();
 ```
 
 ## 広告の例
-![Banner Default](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/banner_default.png)
-![Banner Large Default](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/banner_large_default.png)
-
-
-
-
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/banner_default.png" width="216" height="384">
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/banner_large_default.png" width="216" height="384">
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/banner_rectangle_default.png" width="216" height="384">
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/interstitial_default.png" width="216" height="384">
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/banner_bta.png" width="216" height="384">
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/banner_large_bta.png" width="216" height="384">
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/banner_rectangle_bta.png" width="216" height="384">
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/bta_interstitial.png" width="216" height="384">
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/banner_coupon.png" width="216" height="384">
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/banner_large_coupon.png" width="216" height="384">
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/banner_rectangle_coupon.png" width="216" height="384">
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/coupon_interstitial.png" width="216" height="384">
 
