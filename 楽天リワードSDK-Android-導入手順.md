@@ -228,7 +228,7 @@ Dark
 
 
 Light
-![Light](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/portalButtonLight.png)
+![Light](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/portalButtonLight.jpeg)
 
 ### ポイント未獲得件数を示すバッジ
 ユーザミッションを達成したもののポイントをまだ取得していない場合、未獲得となっている件数が、
