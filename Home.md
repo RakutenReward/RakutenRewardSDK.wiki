@@ -1,3 +1,5 @@
+![RakutenReward](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/logo_pc.png)
+
 Welcome to the RakutenRewardSDK wiki!  (楽天リワードSDKのwikiへようこそ)
 
 Select Language
