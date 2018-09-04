@@ -80,29 +80,195 @@ SDKの一部のコードに対し、ProGuardの例外設定を行う必要があ
 SDKの初期化に関しましては、[楽天リワードSDK導入マニュアル](https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK-Android-%E5%B0%8E%E5%85%A5%E6%89%8B%E9%A0%86)を参照してください。
 
 ## Android 6 のパーミッションの設定について
+Ad 機能では広告の最適化のためユーザの位置情報を取得しております。
+位置情報を取得するため、Android 6　以上ではランタイムで権限を取得する必要があります。
+以下は例です。
 
+```
+private final int MY_PERMISSIONS_REQUEST_READ_CONTACTS = 100;
+
+@Override
+public void onCreate(Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
+ ....
+ if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M && !checkPermission(getApplicationContext())) {
+       ActivityCompat.requestPermissions(this,
+            new String[]{Manifest.permission.ACCESS_COARSE_LOCATION, Manifest.permission.ACCESS_FINE_LOCATION},
+            MY_PERMISSIONS_REQUEST_READ_CONTACTS);
+    }
+}
+
+private boolean checkPermission(Context context) {
+    return (ContextCompat.checkSelfPermission(context, Manifest.permission.ACCESS_FINE_LOCATION)== PackageManager.PERMISSION_GRANTED)
+            && (ContextCompat.checkSelfPermission(context, Manifest.permission.ACCESS_COARSE_LOCATION)== PackageManager.PERMISSION_GRANTED);
+}
+```
 
 
 ## SDKが提供する広告のサイズ
 SDKでは3つのバナータイプとインタースティシャルタイプの広告を提供いたします。
 
-| プロパティ  | 型 | 説明 |
+| 広告名  | サイズ | クラス名 |
 |---|---|---|
-| status  | Status  | リワード機能の状態  |
-| user  | RakutenRewardUser  | ユーザの情報(ポイント、ログイン状態など)  |
-
+| バナー(320x50)  | 320 x 50  | jp.co.rakuten.reward.rewardsdk.ui.ads.layout.RakutenADBannerView  |
+| バナー(320x100) | 320 x 100 | jp.co.rakuten.reward.rewardsdk.ui.ads.layout.RakutenADBannerView |
+| バナー(300x250) | 300 x 250 | jp.co.rakuten.reward.rewardsdk.ui.ads.layout.RakutenADBannerView |
+| インタースティシャル | 全画面 | jp.co.rakuten.reward.rewardsdk.ui.ads.layout.RakutenADInterstitial |
 
 ## バナータイプの広告を利用する
+広告は60秒自動で更新されます(変更不可)。
+
 ### XML レイアウトをご利用の場合
+レイアウトXMLにRakutenADBannerView を追加します。
+　
+```
+<RelativeLayout
+ xmlns:android="http://schemas.android.com/apk/res/android"
+ xmlns:rakutenreward="http://schemas.android.com/apk/res-auto"
+ android:orientation="vertical"
+ android:layout_width="match_parent"
+ android:layout_height="match_parent">
+    
+   <jp.co.rakuten.reward.rewardsdk.ui.ads.layout.RakutenADBannerView
+ android:id="@+id/adbanner"
+ android:layout_height="wrap_content"
+ android:layout_width="wrap_content"
+ android:gravity="center"
+ android:layout_centerHorizontal="true"
+ android:layout_alignParentBottom="true"
+ android:layout_gravity="center"
+ rakutenreward:locationId="Test"
+ rakutenreward:adSize="BANNER"
+ />
+</RelativeLayout>
+```
+rakutenreward:locationId, rakutenreward:adSize は必ずしてしてください。
+
+※locationIdは、広告位置を区別してレポートに反映させるために使用します。(現在使用していませんが必須項目にしております)
+
 
 ### コードで追加する場合
 
+```
+RakutenADBannerView bannerView = new RakutenADBannerView(this);
+bannerView.setLocationId("test");
+bannerView.setSize(RAdSize.RECTANGLE);
+addContentView(bannerView, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+bannerView.load();
+```
 
+
+### その他の機能
+#### RakutenAdViewListener
+このリスナーは広告イベントのコールバックを提供します。
+
+```
+public interface RakutenAdViewListener {
+    void didReceiveAd();
+    void didFailedToReceiveAd(String message, int radErrorCode);
+}
+```
+
+| メソッド名  | 記述 |
+|---|---|
+| didReceivedAd | 広告を取得に成功した |
+| didFailedToReceiveAd  | 広告の取得に失敗した |
+
+このコールバックを受け取るにはリスナーを実装してセットする必要があります。
+(以下はその例になります)
+
+```
+public class AdSDKViewBannerTestActivity extends Activity implements RakutenAdViewListener {
+ private final static String TAG = "AdSDKViewBannerActivity";
+
+ private RakutenADBannerView radBannerView;   
+ 
+ @Override
+ public void onCreate(Bundle savedInstanceState) {
+       super.onCreate(savedInstanceState);
+       setContentView(R.layout.acitivity_adsdk2_banner);
+ this.radBannerView = findViewById(R.id.adbanner);
+ this.radBannerView.setListener(this);
+        }
+
+   
+
+ /**
+ * RakutenAdViewListener
+ */
+ @Override
+ public void didReceiveAd() {
+       Log.i(TAG, "We received ad correctly.");
+   }
+
+ @Override
+ public void didFailedToReceiveAd(String message, int radErrorCode) {
+        Log.i(TAG, "Failed to receive ad.");
+   }
+}
+```
+
+#### エラーコード
+**didFailedToReceiveAd** で受け取るエラーコードは以下のようになります。
+
+| エラー  | 値 | 説明 |
+|---|---|---|
+| NetworkError | 1001 | ネットワークエラー |
+| NoAvailableAd | 1002 | 広告が取得できませんでした |
+| NoLocationidError | 1005 | locationidが正しく設定されていません |
+| AppCodeMissingError | 1006 | リワードSDKのAppCodeが正しく設定されていません |
+
+
+####　広告のリロード
+
+####  サーチクーポンを利用する
+楽天リワードSDKの広告では検索ワードに連動した広告(クーポン)を配信しております。
+特定のワードやユーザ入力に連動した広告を出す場合は以下のメソッドを使って検索ワードを更新します。
+
+```
+radBannerView.setSearchWord("カバン");
+```
+
+※設定をしてもサーチクーポンが必ず表示されることはありません。
 
 ## インタースティシャルタイプの広告を提供する
+インタースティシャル広告を実装する手順は以下になります
+(インタースティシャル広告は縦表示のみをサポートします。横表示の場合は表示されません。また
+縦表示から横表示に変えた場合は自動的に閉じます)。
 
+1. RakutenADInterstitial のインスタンスを作成します。
+2. locationid を設定します。
+3. (任意)Listenerを設定します。
+4. loadAd() メソッドを呼び出します。
 
+### 1. RakutenADInterstitial のインスタンスを作成します
 
+```
+public class AdSDKActivity extends Activity {
+ private RakutenADInterstitial rakutenADInterstitial;
 
+ @Override
+ protected void onCreate(Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
+    rakutenADInterstitial = new RakutenADInterstitial(this);
+ }
+}
+```
 
+### 2. locationid を設定します
+```
+rakutenADInterstitial.setLocationId("abc");
+```
+
+※locationidは英数字20文字まで利用できます
+
+### 3. (任意)Listenerを設定します
+
+### 4. loadAd() メソッドを呼び出します
+
+```
+rakutenADInterstitial.loadAd();
+```
+
+## 広告の例
 
