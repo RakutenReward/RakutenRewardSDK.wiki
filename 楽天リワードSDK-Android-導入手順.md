@@ -184,4 +184,110 @@ protected void onDestroy() {
 ```
 
 ## ミッションの達成について
+ミッションを達成するにはアクションを送信する必要があります。
+またミッションが達成されると、通知UIが表示されます(通知UIは変更可能です)。
+
+### アクション実行時
+ユーザがアクションを行なったら、下記のメソッドを実行してください。その際、ミッションに関連づけられた
+**actionCode** を引数として渡してください。
+
+```
+RakutenReward.getInstance().logAction(actionCode);
+```
+### 通知UI
+ユーザがアクションを実行してミッションが達成されると、通知UIが表示されます。　
+SDKはモーダル及びバナーの通知UIを用意しています。
+
+![Modal Android Notification](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/Modal.jpeg) ![Banner](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/Banner.jpeg)
+
+
+### 通知タイプ
+ミッション達成時の通知の方法は4通りあります。
+上記のモーダル、バナーの通知UIを表示するパターンに加えて、通知UIを表示しない方式と、アプリ側で
+任意の通知UIを設定する方法があります。
+これらは開発者ポータルでミッションを設定する際に定義することができます。
+
+|  通知タイプ  |  UI  |
+| ---- | ---- |
+|  モーダル  |  SDKが用意したモーダルUIが表示されます  |
+|  バナー  |  SDKが用意したバナーUIが表示されます  |
+|  カスタム  |  開発者側で任意のUIを設定できます  |
+|  通知なし  |  通知UIは表示されません  |
+
+## ポータルボタン
+ポータルボタンはリワードポータルへアクセスするためのボタンです。SDKが用意した
+RewardPortalButtonクラスを使用することで、アプリ内ポータルボタンを配置することが可能です。
+
+## カラータイプ
+ポータルボタンにはDarkとLightの2通りのカラータイプがあります。
+背景が明るい色の場合はDarkを、背景が暗い場合はLightを使用してください。
+初期値はLightに設定されています。　
+
+Dark
+
+
+Light
+
+
+### ポイント未獲得件数を示すバッジ
+ユーザミッションを達成したもののポイントをまだ取得していない場合、未獲得となっている件数が、
+ポータルボタンの上に赤丸のバッジとして表示されます。バッジの位置はデフォルトでは右上ですが、
+コードから変更することも可能です。(後述) 
+
+### ポータルボタンの使用方法
+ポータルボタンを使用するActivityは、上述の通りRakutenRewardBaseActivityを継承するか、
+RakutenRewardLifecycleのメソッドを呼ぶ必要があります。その上で、下記のように任意の箇所に
+RewardButtonを配置してください。
+
+```
+<jp.co.rakuten.reward.rewardsdk.api.ui.RewardButton
+  android:id="@+id/portalButton"
+  android:layout_width="55dp"
+  android:layout_height="55dp" />
+```
+
+### ポータルボタンのカスタマイズ
+```
+// Get instance of portal button
+portalButton = (RewardButton)findViewById(R.id.portalButton);
+
+
+// Change color type of button
+portalButton.setButtonColor(RewardButtonColorType.DARK);
+
+// Change image of button
+portalButton.setImage(R.drawable.custom_image);
+
+// Change badge position of button
+portalButton.setBadgePosition(BadgePosition.POSITION_BOTTOM_RIGHT);
+```
+
+### ポータルボタンをセッション状態を同期される
+ポータルボタンはSDKのセッションステータス(後述)がOnline以外の場合、グレーアウトしてタップ不能の
+状態になります。
+ActivityがRakutenRewardBaseActivityを継承している場合は、セッションステータスがOnlineになったタイミング
+でポータルボタンも自動的に使用可能になりますが、ActivityがRakutenRewardBaseActivityを継承していない場合、
+下記のようにRakutenRewardListenerを実装してリスナーにセットしてください。
+
+```
+public class YourActivity extends Activity implements RakutenRewardListener {
+
+    @Override
+    protected void onStart() {
+        super.onStart();
+        // Set Listener
+        RakutenReward.getInstance().setListener(this);
+        RakutenRewardLifecycle.onStart(this);
+    }
+}
+```
+
+### ポータル表示をコードから行う
+下記のメソッドを呼ぶことで、ポータルボタンを使わずにポータルを表示することも可能です。
+
+
+
+
+
+
 
