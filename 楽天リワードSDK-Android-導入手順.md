@@ -92,3 +92,96 @@ Google Play Service SDKをご利用でない場合は以下の記述が必要に
 -dontwarn jp.co.rakuten.reward.rewardsdk.**
 ```
 
+***
+
+## リワードSDKの使用方法(SDKの初期化)
+リワード機能の使用方法(SDKの初期化の方法)は2通りあります。
+1つはActivityクラスを継承した**RakutenRewardBaseActivity**クラスを継承したActivityを利用する方法
+もう1つはご利用のActivityなどに**RakutenRewardLifecycle**のメソッドを直接呼ぶ方法です。
+
+### RakutenRewardBaseActivity　を継承する
+```
+import jp.co.rakuten.reward.rewardsdk.api.activity.RakutenRewardBaseActivity;
+
+public class MainActivity extends RakutenRewardBaseActivity {
+```
+
+**RakutenRewardBaseActivity**クラスは、自身のonCreate, onStart, onResume, onPause, onDestroy メソッド
+を利用して処理を行います。よってこれらのメソッドをオーバーライドする際は、下記のように親クラスのメソッドを呼ぶのを
+忘れないでください。
+※RakutenRewardBaseActivityは、リワード機能にアクセスする全てのActivityで継承する必要があります。
+
+```
+@Override
+public void onCreate(Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
+    ...
+}
+
+@Override
+public void onStart() {
+    super.onStart();
+    ...
+}
+
+@Override
+public void onResume() {
+    super.onResume();
+    ...
+}
+
+@Override
+public void onPause() {
+    super.onPause();
+    ...
+}
+
+@Override
+public void onDestroy() {
+    super.onDestroy();
+    ...
+}
+```
+
+### RakutenRewardLifecycle クラスを使用する
+Activityがすでに他のクラスを継承しているなどの理由により継承が難しい場合は、下記のように
+**RakutenRewardLifecycle**のメソッドを直接呼ぶことでリワード機能が使用可能になります。
+※リワード機能にアクセスする全てのActivityで下記のメソッドを呼ぶ必要があります。
+
+```
+@Override
+protected void onCreate(Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
+
+    RakutenRewardLifecycle.onCreate(this);
+}
+
+@Override
+protected void onStart() {
+    super.onStart();
+
+    RakutenRewardLifecycle.onStart(this);
+}
+
+@Override
+protected void onResume() {
+    super.onResume();
+
+    RakutenRewardLifecycle.onResume(this);
+}
+
+@Override
+protected void onPause() {
+    super.onPause();
+    RakutenRewardLifecycle.onPause(this);
+}
+
+@Override
+protected void onDestroy() {
+    super.onDestroy();
+    RakutenRewardLifecycle.onDestroy();
+}
+```
+
+## ミッションの達成について
+
