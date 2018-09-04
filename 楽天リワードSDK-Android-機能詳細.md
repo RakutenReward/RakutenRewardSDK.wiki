@@ -53,17 +53,108 @@ String sdkVersion = RakutenReward.getInstance().getVersion();
 ```
 
 ## OptedOut
-ユーザはポータルの設定画面から、リワード機能をオプトアウト(無効化)
+ユーザはポータルの設定画面から、リワード機能をオプトアウト(無効化)することができます。
+ユーザがリワード機能を無効化した場合、optedOutの値はtrueになります。
 
+```
+Boolean isOptedOut = RakutenReward.getInstance().isOptedOut();
+```
 
 ## uiEnabled
+ユーザはポータルの設定画面から、ミッション達成時の通知 UI の表示有無を選択することができま す。ユーザが通知 UI を非表示に設定した場合、uiEnabled の値は false になります。
 
-
+```
+Boolean isUIEnabled = RakutenReward.getInstance().isUiEnabled();
+```
 
 ***
 
 # RakutenRewardUser クラス
 RakutenRewardUser クラスはユーザ情報を持つクラスで、下記のプロパティにアクセス可能です。
+
+
+
+Userクラスのオブジェクトは、下記のように取得できます。
+
+```
+RakutenRewardUser user = RakutenReward.getInstance().getUser();
+```
+
+## 通知UIの非表示
+
+
+# MissionAchievementData クラス
+MissionAchievementData はユーザが達成したミッションの情報を定義したクラスで、
+下記のプロパティを保持しています。
+
+| プロパティ  | 型 |　説明 |
+|---|---|---|
+| iconUrl | String | アイコン画像の URL |
+| instruction | String | ミッションの説明 |
+| action | String | アクションコード | 
+| notificationType | String | 通知タイプ |
+| achievedDate | Date | ミッション達成日 |
+| point | Int | 達成時に得られるポイント数 |
+| custom | Bool | 通知タイプが Custom の場合は true, それ以外の場合は false |
+
+# RakutenRewardListener
+RakutenRewardListener は、下記のメソッドを宣言するインタフェースです。これを実装することに より、ステータスやユーザ情報の変更、ミッションの達成等があった場合に通知を受け取ることが できます。
+
+```
+package jp.co.rakuten.reward.rewardsdk.api.listener;
+
+public interface RakutenRewardListener {
+  public void onUnclaimedAchievement(MissionAchievementData achievement); public void 
+  onUserUpdated(RakutenRewardUser user);
+  public void onSDKStateChanged(Status status);
+}
+```
+
+## 実装方法
+上記の通知を受け取りたい場合、下記の例を参考に RakutenRewardListener の実装を行なってください。
+※RakutenRewardBaseActivity を継承している場合、RakutenRewardBaseActivity 自身が RakutenRewardListener の実装を行なっているため、この処理は必要ありません
+
+```
+public class ListenerObject implements RakutenRewardListener { 
+  @Override
+  protected void onCreate(Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
+    // Set Listener
+    RakutenReward.getInstance().setListener(this);
+  }
+```
+
+## 各コールバックメソッドについて
+### onUserUpdated(RakutenRewardUser user)
+ユーザ情報に変更があった時に呼ばれます。
+(例:ユーザがログイン又はログアウトした時)
+
+
+### onUnclaimedAchievement(MissionAchievementData achievement)
+ユーザがミッションを達成した際に呼ばれます。ミッションの達成通知 UI をカスタムに設定している場合、
+このメソッド内に独自UIを表示する処理を実装することで、独自 UI を表示することができます。
+
+### onSDKStateChanged(Status status)
+Status の値に変更があった時に呼ばれます。
+例えば1日1回、初回起動時にミッションを達成させたい場合、
+このコールバックを利用して実装することが可能です。
+下記のように、ステータスが Online になったタイミングを検知して、logAction メソッドを呼んでください。 
+※1日1回等の判定は別途必要です
+
+```
+@Override
+public void onSDKStateChanged(Status status) { 
+  switch (status) {
+     case ONLINE: logAciton(actionCodeOfLaunchMisssion);
+       break;
+     case OFFLINE:
+       break;
+     case APPCODEINVALID:
+       break;
+  }
+}
+```
+
 
 # その他の機能について
 ## 楽天会員のサインページの表示をコードから行う
