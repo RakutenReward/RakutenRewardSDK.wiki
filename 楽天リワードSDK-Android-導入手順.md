@@ -224,11 +224,11 @@ RewardPortalButtonクラスを使用することで、アプリ内ポータル�
 初期値はLightに設定されています。　
 
 Dark
-![Dark](https://mprewardsdk.blob.core.windows.net/sdk-portal/Android/reward_icon_black.png)
+![Dark](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/reward_icon_black.png)
 
 
 Light
-![Light](https://mprewardsdk.blob.core.windows.net/sdk-portal/Android/portalButtonLight.png)
+![Light](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/portalButtonLight.png)
 
 ### ポイント未獲得件数を示すバッジ
 ユーザミッションを達成したもののポイントをまだ取得していない場合、未獲得となっている件数が、
