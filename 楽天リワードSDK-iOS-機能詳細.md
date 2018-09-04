@@ -93,6 +93,7 @@ MissionAchievementData はユーザが達成したミッションの情報
 下記のプロパティを保持しています。
 
 | プロパティ | 型 | 説明 |
+|---|---|---|
 | name | String | ミッション名 |
 | iconUrl | String | アイコン画像の URL |
 | instruction | String | ミッションの説明 |
