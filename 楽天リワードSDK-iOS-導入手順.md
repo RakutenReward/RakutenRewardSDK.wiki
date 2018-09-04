@@ -16,10 +16,16 @@ Objective-C, Objective-C++をご利用の場合は別途Swift用の設定が必�
 ## SDKをプロジェクトにインポートする
 "RakutenRewardSDK.framework" を "Embed Framework"　に追加する。
 
+![import](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/ios/sdkimport.png)
+
+
 ## Objective-Cでアプリケーションを開発し散る場合
 Swift の Framework を読み込むために”Build Settings”で Swift のコンパイルに関する設定をする必要が
 あります。
 “Always Embed Swift Standard Libraries” を Yes に設定します。
+
+![Always Swift](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/ios/alwaysswift.png)
+
 
 ## Objective-C++ でアプリを開発している場合
 Objective-C での設定に加えて、Objective-C++ で Swift のヘッダーを読み込むのに必要な場合があり ます。(RewardSDK.h ではなく RewardSDK-Swift.h)
@@ -33,6 +39,8 @@ SDK を使用する上で、いくつかのドメインに対して ATS �
 (こちらに設定している理由は広告主様のページがSSL設定をしていないケースがあるからです)
 * jp
 * net
+
+![ATS](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/ios/ats.png)
 
 ## リワードSDKの使用方法(SDKの初期化)
 SDK を組み込んだら、AppDelegate クラスに下記のコードを記載してください。 
@@ -183,7 +191,7 @@ simulator 用の architecture が 含まれていることによるエラー�
 その際は下記のように simulator 用の architecture をビルドから除外する設定を追加してください。
 
 1. **“Build Phases”** を選択
-2. 左上の+ボタンから**"New Run Script Phase"** を選択
+2. 左上の+ボタンから**New Run Script Phase** を選択
 3. 下記のスクリプトを追加(サンプルアプリからコピー可能)
 
 ※スクリプト内で使用している${TARGET_BUILD_DIR}等の環境変数がセットされていることをご確認ください。
