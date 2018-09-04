@@ -45,11 +45,26 @@ repositories {
 ### AndroidManifest.xml の設定
 
 ```
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+<!-- For Ad SDK-->
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
 ```
 
 加えて、SDKで使用するActivityの追加が必要です。
 
 ```
+<application>
+ <!-- Reward Related Activity -->
+    <activity android:name="jp.co.rakuten.reward.rewardsdk.api.activity.RakutenRewardSDKActivity"></activity>
+    <activity android:name="jp.co.rakuten.reward.rewardsdk.api.activity.RakutenRewardBrowserActivity"></activity>
+    
+ <!-- Reward SDK application key -->
+    <meta-data android:name="jp.co.rakuten.rewardsdk.appcode" android:value="{YOUR_APPLICATION_KEY}" />
+    ...
+</application>
 ```
 
 ### Proguardの設定
