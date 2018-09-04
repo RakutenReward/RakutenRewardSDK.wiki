@@ -9,7 +9,7 @@
 
 ## SDKをAndroidのプロジェクトにインポートする
 
-### SDK(jarファイル　)をプロジェクトにコピーする
+### SDK(jarファイル)をプロジェクトにコピーする
 以下ではlibsフォルダーにコピーしています
 
 
@@ -224,10 +224,11 @@ RewardPortalButtonクラスを使用することで、アプリ内ポータル�
 初期値はLightに設定されています。　
 
 Dark
+![Dark](https://mprewardsdk.blob.core.windows.net/sdk-portal/Android/reward_icon_black.png)
 
 
 Light
-
+![Light](https://mprewardsdk.blob.core.windows.net/sdk-portal/Android/portalButtonLight.png)
 
 ### ポイント未獲得件数を示すバッジ
 ユーザミッションを達成したもののポイントをまだ取得していない場合、未獲得となっている件数が、
@@ -284,6 +285,20 @@ public class YourActivity extends Activity implements RakutenRewardListener {
 
 ### ポータル表示をコードから行う
 下記のメソッドを呼ぶことで、ポータルボタンを使わずにポータルを表示することも可能です。
+
+```
+RakutenReward.getInstance().openPortal();
+```
+
+### ポイント未獲得件数を標準のポータルボタン以外の箇所で使用する
+ポータルへの導線を独自に実装する場合は、下記の値を利用し、ポイント未獲得件数をユーザに示すようにしてください。
+ユーザ自身にミッション機能に気づいてもらうために、必ず実装してください。
+アプリのデザイン上なので難しい場合は、別途ご相談ください。
+
+
+
+
+※ポータルボタンをご利用でない場合、リワードへの導線文言は上記画像のように「楽天リワー ド」と置いてください。変更をご希望の際は、別途ご相談ください。
 
 
 
