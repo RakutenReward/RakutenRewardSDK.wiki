@@ -68,15 +68,37 @@ SDKでは3つのバナータイプとインタースティシャルタイプの�
 | バナー(300x250) |300 x 250| RakutenADBannerView |
 | インタースティシャル |全画面| RakutenADInterstitial |
 
+## バナータイプの広告を利用する
+広告は60秒自動で更新されます(変更不可)。
+### storyboard を利用する場合
+1. RakutenADBannerView を storyboard　に追加する　
+2. locatioid を設定する
+3. 広告タイプを設定する
+4. 広告をロードする
+
+#### RakutenADBannerView を storyboard　に追加する
+
+#### locationid を設定する
+
+#### 広告タイプを設定する
+
+#### 広告をロードする
+
+### コードで追加する場合
+1. RakutenADBannerViewのインスタンスを作成
+2. 作成したインスタンスをViewに追加する
+3. locatioid を設定する
+4. 広告タイプを設定する
+5. 広告をロードする
+
+### その他の機能
 
 
-# その他の機能
-## RADBannerViewListener
-
-## 
+## インタースティシャルタイプの広告を提供する
 
 
-##  サーチクーポンを利用する
+
+
 
 
 ## 広告の例
