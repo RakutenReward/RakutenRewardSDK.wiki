@@ -13,7 +13,7 @@
 ## SDKをプロジェクトにインポートする
 "RakutenRewardSDK.framework" を "Embed Framework"　に追加する。
 
-![import](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOs/sdkimport.png)
+![import](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/sdkimport.png)
 
 
 ## Objective-Cでアプリケーションを開発する場合
