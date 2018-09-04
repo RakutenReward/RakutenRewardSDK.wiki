@@ -1,5 +1,6 @@
 # APIドキュメンテーション
 バージョン2.2.1([https://reward.rakuten.co.jp/documentation/apidocs/Android/2.2.1/javadoc/index.html](リンク))
+
 バージョン2.3([https://reward.rakuten.co.jp/documentation/apidocs/Android/2.3/javadoc/index.html](リンク))
 
 # 詳細な機能について
