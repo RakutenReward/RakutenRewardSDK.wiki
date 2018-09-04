@@ -72,6 +72,12 @@ Boolean isUIEnabled = RakutenReward.getInstance().isUiEnabled();
 # RakutenRewardUser クラス
 RakutenRewardUser クラスはユーザ情報を持つクラスで、下記のプロパティにアクセス可能です。
 
+| プロパティ  | 型 |　説明 |
+|---|---|---|
+| unclaimed | Int | ポイント未獲得ミッション数 |
+| point | Int |　現在のポイント数 |
+| signin | Bool | 楽天アカウントへのログイン状態 |
+| achievementList | List<MissionAchievementData> | MissionAchievementDataリスト |
 
 
 Userクラスのオブジェクトは、下記のように取得できます。
@@ -81,7 +87,13 @@ RakutenRewardUser user = RakutenReward.getInstance().getUser();
 ```
 
 ## 通知UIの非表示
+ユーザがミッションを達成すると、SDK はモーダル・バナー等の達成通知 UI を表示します。
+これらの通知 UI を表示させたくない場合、下記のメソッドを呼ぶことで通知 UI の表示/非表示を切り替える
+ことができます。
 
+```
+RakutenReward.getInstance().setUiEnabled(getApplicationContext(), false);
+```
 
 # MissionAchievementData クラス
 MissionAchievementData はユーザが達成したミッションの情報を定義したクラスで、
