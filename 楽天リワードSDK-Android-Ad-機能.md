@@ -187,9 +187,9 @@ public class AdSDKViewBannerTestActivity extends Activity implements RakutenAdVi
  public void onCreate(Bundle savedInstanceState) {
        super.onCreate(savedInstanceState);
        setContentView(R.layout.acitivity_adsdk2_banner);
- this.radBannerView = findViewById(R.id.adbanner);
- this.radBannerView.setListener(this);
-        }
+       this.radBannerView = findViewById(R.id.adbanner);
+       this.radBannerView.setListener(this);
+ }
 
    
 
