@@ -24,7 +24,7 @@ Swift の Framework を読み込むために”Build Settings”で Swift の
 あります。
 “Always Embed Swift Standard Libraries” を Yes に設定します。
 
-![Always Swift](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/ios/alwaysswift.png)
+![Always Swift](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/alwaysswift.png)
 
 
 ## Objective-C++ でアプリを開発している場合
@@ -40,7 +40,7 @@ SDK を使用する上で、いくつかのドメインに対して ATS �
 * jp
 * net
 
-![ATS](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/ios/ats.png)
+![ATS](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/ats.png)
 
 ## リワードSDKの使用方法(SDKの初期化)
 SDK を組み込んだら、AppDelegate クラスに下記のコードを記載してください。 
