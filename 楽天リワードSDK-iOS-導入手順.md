@@ -19,7 +19,7 @@ Objective-C, Objective-C++をご利用の場合は別途Swift用の設定が必�
 ![import](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/ios/sdkimport.png)
 
 
-## Objective-Cでアプリケーションを開発し散る場合
+## Objective-Cでアプリケーションを開発する場合
 Swift の Framework を読み込むために”Build Settings”で Swift のコンパイルに関する設定をする必要が
 あります。
 “Always Embed Swift Standard Libraries” を Yes に設定します。
