@@ -199,12 +199,12 @@ public class AdSDKViewBannerTestActivity extends Activity implements RakutenAdVi
  @Override
  public void didReceiveAd() {
        Log.i(TAG, "We received ad correctly.");
-   }
+ }
 
  @Override
  public void didFailedToReceiveAd(String message, int radErrorCode) {
         Log.i(TAG, "Failed to receive ad.");
-   }
+ }
 }
 ```
 
@@ -263,6 +263,9 @@ rakutenADInterstitial.setLocationId("abc");
 ※locationidは英数字20文字まで利用できます
 
 ### 3. (任意)Listenerを設定します
+```
+rakutenADInterstitial.setListener(this);
+```
 
 ### 4. loadAd() メソッドを呼び出します
 
@@ -271,4 +274,10 @@ rakutenADInterstitial.loadAd();
 ```
 
 ## 広告の例
+![Banner Default](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/banner_default.png)
+![Banner Large Default](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/banner_large_default.png)
+
+
+
+
 
