@@ -71,12 +71,16 @@ SDKでは3つのバナータイプとインタースティシャルタイプの�
 ## バナータイプの広告を利用する
 広告は60秒自動で更新されます(変更不可)。
 ### storyboard を利用する場合
-1. RakutenADBannerView を storyboard　に追加する　
+1. RakutenADBannerView(UIView) を storyboard　に追加する
+2. 　
 2. locatioid を設定する
 3. 広告タイプを設定する
 4. 広告をロードする
 
 #### RakutenADBannerView を storyboard　に追加する
+(以下の例は320x50のバナーになります)
+UIView(サイズ width: 320, height: 50) をstoryboard もしくはxibに追加する。
+(任意の場所に置くことができます)
 
 #### locationid を設定する
 
@@ -94,9 +98,14 @@ SDKでは3つのバナータイプとインタースティシャルタイプの�
 ## バナータイプその他の機能
 ### RakutenADBannerViewDelegate
 
+
+
 ## インタースティシャルタイプの広告を提供する
 
 ## インタースティシャルタイプその他の機能
+インタースティシャル広告を実装する手順は以下になります (インタースティシャル広告は縦表示のみをサポートします。
+横表示の場合は表示されません。また 縦表示から横表示に変えた場合は自動的に閉じます)。
+
 ### RakutenADInterstitialDelegate
 
 
