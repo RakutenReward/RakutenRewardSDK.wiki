@@ -1,1 +1,85 @@
 # スタートガイド
+こちらは、楽天リワードSDKをご利用の開発者様で、アプリネイティブ広告をご利用のためのガイドになります。 
+動作環境は楽天リワードSDKのドキュメントをご参照ください。(楽天リワードSDK) こちらの機能はSDK5.0バージョン以降になります。
+
+## 導入手順
+1. アプリケーションを開発者ポータルに登録する([開発者ポータル](https://developer.reward.gl.rakuten.co.jp/main))  
+2. SDKをダウンロードページよりダウンロードする([SDKダウンロード](https://reward.rakuten.co.jp/documentation/newsdk-download-links.php))
+3. 開発者ポータルよりミッションを登録する(アプリごとにキーを取得する)
+4. SDKをプロジェクトにインポートする
+5. SDKを初期化する(初期化処理を行う)
+6. Adのレイアウトをアプリに追加する
+
+## SDKをプロジェクトにインポートする
+"RakutenRewardSDK.framework" を "Embed Framework"　に追加する。
+
+![import](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOs/sdkimport.png)
+
+
+## Objective-Cでアプリケーションを開発する場合
+Swift の Framework を読み込むために”Build Settings”で Swift のコンパイルに関する設定をする必要が
+あります。
+“Always Embed Swift Standard Libraries” を Yes に設定します。
+
+![Always Swift](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/alwaysswift.png)
+
+
+## Objective-C++ でアプリを開発している場合
+Objective-C での設定に加えて、Objective-C++ で Swift のヘッダーを読み込むのに必要な場合があり ます。(RewardSDK.h ではなく RewardSDK-Swift.h)
+
+```
+#import <RakutenRewardSDK/RakutenRewardSDK-Swift.h>
+```
+## ATSの設定
+SDK を使用する上で、いくつかのドメインに対して ATS の設定が必要になります。
+下記のドメイン に対して、ATS の例外設定を追加してください。
+(こちらに設定している理由は広告主様のページがSSL設定をしていないケースがあるからです)
+* jp
+* net
+
+![ATS](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/ats.png)
+
+## SDK の初期化
+SDKの初期化に関しましては、[楽天リワードSDK導入マニュアル](https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK-iOS-%E5%B0%8E%E5%85%A5%E6%89%8B%E9%A0%86)を参照してください。
+
+## App Store へのアップロード時の設定について
+SDK は実機及びシミュレータに対応した、ユニバーサルフレームワークの形式を取っています。 そのためアプリをアーカイブして iTunes Connect にアップロードする際、 simulator 用の architecture が 含まれていることによるエラーが発生する場合があります。 その際は下記のように simulator 用の architecture をビルドから除外する設定を追加してください。
+
+1. “Build Phases” を選択
+2. 左上の+ボタンからNew Run Script Phase を選択
+3. 下記のスクリプトを追加(サンプルアプリからコピー可能)
+※スクリプト内で使用している${TARGET_BUILD_DIR}等の環境変数がセットされていることをご確認ください。
+
+## Info.plist
+Ad 機能では広告の最適化のためユーザの位置情報を取得しております。 位置情報を取得するため、
+**Info.plist**に位置情報
+
+```
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>広告最適化のため位置情報を取得します</string>
+```
+## SDKが提供する広告のサイズ
+SDKでは3つのバナータイプとインタースティシャルタイプの広告を提供いたします。
+
+| 広告名  | サイズ | クラス名 |
+|---|---|---|
+| バナー(320x50)  |320 x 50| RakutenADBannerView |
+| バナー(320x100) |320 x 100| RakutenADBannerView |
+| バナー(300x250) |300 x 250| RakutenADBannerView |
+| インタースティシャル |全画面| RakutenADInterstitial |
+
+
+
+# その他の機能
+## RADBannerViewListener
+
+## 
+
+
+##  サーチクーポンを利用する
+
+
+## 広告の例
+
+
+
