@@ -220,6 +220,10 @@ public class AdSDKViewBannerTestActivity extends Activity implements RakutenAdVi
 
 
 ####　広告のリロード
+loadメソッドを呼び出すことで広告をリロードできます
+```
+radBannerView.load(context);
+```
 
 ####  サーチクーポンを利用する
 楽天リワードSDKの広告では検索ワードに連動した広告(クーポン)を配信しております。
