@@ -1,8 +1,216 @@
 # APIドキュメンテーション
 バージョン3.2.2
+
 (https://reward.rakuten.co.jp/documentation/apidocs/iOS/3.2.2/doc/index.html)
 
 # 詳細な機能について
 ## RakutenReward クラス
 アプリから SDK 側の情報を取得する場合、RakutenReward クラスの下記メソッドを使用してください。
 
+| メソッド　  | 戻り値の型 | 説明 |
+|---|---|---|
+| getStatus  | RakutenRewardStatus  | リワード機能のステータスを返します  |
+| getUser | User | ユーザ情報を返します |
+| isOptedOut | Bool | リワード機能の opt-in/out 設定を返します |
+| isUIEnabled | Bool | 通知 UI の表示/非表示設定を返します |
+| getVersion | String | SDK のバージョンを返します |
+
+## RakutenRewardStatus
+RakutenRewardStatus はリワード機能の状態を返す enum で、下記のように定義されてます。
+
+| メソッド | 戻り値の型 |
+|---|---|
+| Online | リワード機能は正常に動作しています |
+| Offline | 通信又はその他の問題により、リワード機能は正常に動作していません |
+| AppCodeInvalid | AppCode が不正のため、リワード機能は正常に動作していません |
+
+RakutenRewardStatus の値は、下記のように取得することができます。
+
+#### Swift
+```
+let status : RakutenRewardStatus = RakutenReward.sharedInstance.getStatus() 
+```
+
+#### Objective-C
+```
+RakutenRewardStatus status = [RakutenReward sharedInstance] getStatus];
+```
+### getVersion
+SDK のバージョンは String 形式で定義されています。(例:”3.0.0”) 
+下記の方法で SDK のバージョンを取得することができます。
+#### Swift
+```
+let version : String = RakutenReward.sharedInstance.getVersion()
+```
+
+#### Objective-C
+```
+NSString *version = [RakutenReward sharedInstance] getVersion];
+```
+
+### isOptedOut
+ユーザはポータルの設定画面から、リワード機能をオプトアウト(無効化)することができます。
+ユーザがリワード機能を無効化した場合、optedOut の値は true になります。
+
+#### Swift
+```
+let isOptedOut : Bool = RakutenReward.sharedInstance.isOptedOut()
+```
+
+#### Objective-C
+```
+Boolean isOptedout = [RakutenReward sharedInstance] isOptedOut];
+```
+
+### isUIEnabled
+ユーザはポータルの設定画面から、ミッション達成時の通知 UI の表示有無を選択することができます。
+ユーザが通知 UI を非表示に設定した場合、uiEnabled の値は false になります。
+
+#### Swift
+```
+let isUIEnabled : Bool = RakutenReward.sharedInstance.isUIEnabled()
+```
+
+#### Objective-C
+```
+Boolean isUIEnabled = [RakutenReward sharedInstance] isUIEnabled];
+```
+
+## User クラス
+User クラスはユーザ情報を持つクラスで、下記のメソッドにアクセス可能です。
+### Swift
+```
+let user : User? = RakutenReward.sharedInstance.getUser()
+```
+
+### Objective-C
+```
+User *user = [RakutenReward sharedInstance] getUser];
+```
+
+## MissionAchievementData クラス
+MissionAchievementData はユーザが達成したミッションの情報を定義したクラスで、
+下記のプロパティを保持しています。
+
+| プロパティ | 型 | 説明 |
+| name | String | ミッション名 |
+| iconUrl | String | アイコン画像の URL |
+| instruction | String | ミッションの説明 |
+| action | String | アクションコード |
+| notificationType | String | 通知タイプ |
+| achievedDate | Date | ミッション達成日 |
+| point | Int | 達成時に得られるポイント数 |
+| custom | Bool | 通知タイプが Custom の場合は true, それ以外の場合は false |
+
+## RakutenRewardDelegate
+RakutenRewardDelegate は、下記のメソッドを定義したプロトコルです。
+これを実装することにより、ステータスやユーザ情報の変更、ミッションの達成等があった場合に通知を受け取ることがで きます。
+
+```
+public protocol RakutenRewardDelegate {
+  optional func didSDKStateChange(status: RakutenRewardStatus)
+  optional func didUpdateUnclaimedAchievement(missionAchievement: MissionAchievementData)
+  optional func didUpdateUser(user: User) 
+}
+```
+
+## 実装方法
+上記の通知を受け取りたい場合、下記の例を参考に RakutenRewardDelegate の実装を行なってください。
+
+### Swift
+```
+public class ViewController : RakutenRewardDelegate { 
+  override func viewDidLoad() {
+    RakutenReward.sharedInstance.delegate = self 
+  }
+}
+```
+
+### Objective-C
+```
+@interface ViewController : UIViewController<RakutenRweardDelegate> { }
+@implementation ViewController {
+ - (void) viewDidLoad {
+  [super viewDidLoad];
+  [RakutenReward sharedInstance].delegate = self;
+ }
+}
+```
+
+### didUpdateUser(user: User)
+didUpdateUser メソッドはユーザ情報に変更があった時に呼ばれます。 
+(例:ユーザがログイン又はログアウトした時)
+
+### didUpdateUnclaimedAchievement(missionAchievemnet: MissionAchievementData)
+didUpdateUnclaimedAchievement メソッドは、ユーザがミッションを達成した際に呼ばれます。
+ミッションの達成通知 UI をカスタムに設定している場合、
+このメソッド内に独自 UI を表示する処理を 実装することで、独自 UI を表示することができます。
+
+#### Swift
+```
+func didUpdateUnclaimedAchievement(missionAchievement: MissionAchievementData) { 
+  if (missionAchivement.isCustom()) {
+    // Show Custom UI here 
+  }
+}
+```
+
+#### Objective-C
+```
+- (void) didUpdateUnclaimedAchievement: (MissionAchievementData *)missionAchievement {
+  switch(status) {
+    case RakutenRewardStatusOnline:
+      [[RakutenReward sharedInstance] logAction:@"actionCodeOfLaunchMission"];
+      break;
+    case RakutenRewardStatusOffline:
+      break;
+    case RakutenRewardStatusAppCodeInvalid:
+      break;
+  }   
+}
+```
+
+### didSDKStateChange(status: RakutenRewardStatus)
+didSDKStateChange メソッドは RakutenRewardStatus の値に変更があった時に呼ばれます。
+例えば1 日1回、初回起動時にミッションを達成させたい場合、didSDKStateChange を利用して実装することが可能です。
+下記のように、ステータスが Online になったタイミングを検知して、logAction メソッ ドを呼んでください。
+※1日1回等の判定は別途必要です
+
+#### Swift
+```
+func didSDKStateChange(status: RakutenRewardStatus) { 
+  switch(status) {
+    case .Online: RakutenReward.sharedInstance.logAction(actionCodeOfLaunchMission) break
+    case .Offline: break
+    case .AppCodeInvalid: break
+  }
+}
+```
+
+#### Objective-C
+```
+- (void) didUpdateUnclaimedAchievement: (MissionAchievementData *)missionAchievement {
+  switch(status) {
+    case RakutenRewardStatusOnline:
+      [[RakutenReward sharedInstance] logAction:@"actionCodeOfLaunchMission"];
+      break;
+    case RakutenRewardStatusOffline:
+      break;
+    case RakutenRewardStatusAppCodeInvalid:
+      break; 
+  }
+}
+```
+
+# その他の機能について
+## 楽天会員のサインインページの表示 をコードから行う
+
+### Swift
+```
+RakutenReward.sharedInstance.openSignin()
+```
+
+### Objective-C
+```
+[[RakutenReward sharedInstance] openSignin];
+```
