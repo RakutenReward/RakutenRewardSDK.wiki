@@ -73,14 +73,17 @@ SDKでは3つのバナータイプとインタースティシャルタイプの�
 ### Storyboard を利用する場合
 1. RakutenADBannerView(UIView) を storyboard　に追加する
 2. 登録したUIViewをRakutenADBannerViewに設定する
-3. locationid を設定する
-4. 広告タイプ(サイズ)を設定する
-5. 広告をロードする
+3. コードに紐付ける
+4. locationid を設定する
+5. 広告タイプ(サイズ)を設定する
+6. 広告をロードする
 
 ### コードで追加する場合
 1. プロパティを定義する
 2. インスタンスを作成Viewに追加する
-3 - 5 はStoryboardと共通
+3. locationid を設定する
+4. 広告タイプ(サイズ)を設定する
+5. 広告をロードする 
 
 ## Storyboard を利用する場合
 (以下の例は320x50のバナーになります)
@@ -96,6 +99,18 @@ UIView(サイズ width: 320, height: 50) をstoryboard もしくはxibに追加�
 設置したUIViewをXCodeのInspectorよりRakutenADBannerViewに設定する
 
 ![Add class](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/addclass.png)
+
+#### コードに紐付ける
+Storyboard からドラッグ&ドロップでUIをコードに紐付けます
+##### Swift
+```
+@IBOutlet weak var bannerAdView: RakutenADBannerView!
+```
+
+##### Objective-C
+```
+@property (weak, nonatomic) IBOutlet RakutenADBannerView *bannerAdView;
+```
 
 #### locationid を設定する
 ※locationIdは、広告位置を区別してレポートに反映させるために使用します。(現在使用していませんが必須項目にしております)
@@ -129,19 +144,34 @@ self.bannerAdView.adSize = RAdSizeRectangle;
 #### 広告をロードする
 ##### Swift
 ```
+self.bannerAdView.load()
 ```
 
 ##### Objective-C
 ```
+[self.bannerAdView load];
 ```
 
 広告のロードはサイズも指定できます。
 
+##### Swift
+```
+self.bannerAdView.load(AdSize: RAdSize.Banner)
+self.bannerAdView.load(AdSize: RAdSize.Large)
+self.bannerAdView.load(AdSize: RAdSize.Rectangle)
+```
+
+##### Objective-C
+```
+[self.bannerAdView loadWithAdSize:RAdSize.Banner];
+[self.bannerAdView loadWithAdSize:RAdSize.Large];
+[self.bannerAdView loadWithAdSize:RAdSize.Rectangle];
+```
 
 ## コードで追加する場合
+### プロパティを定義する
 
-
-
+### 
 
 ## バナータイプその他の機能
 ### RakutenADBannerViewDelegate
