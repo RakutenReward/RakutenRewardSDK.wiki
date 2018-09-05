@@ -296,10 +296,172 @@ self.bannerAdView.keyword = @"カバン";
 ## インタースティシャルタイプの広告を提供する
 インタースティシャル広告を実装する手順は以下になります (インタースティシャル広告は縦表示のみをサポートします。横表示の場合は表示されません。また 縦表示から横表示に変えた場合は自動的に閉じます)。
 
+1. RakutenADInterstitialのインスタンスをViewController上で作成する
+2. locationidを設定する
+3. 表示するViewControllerを設定する
+4. (任意) RakutenADInterstitialDelegate を設定する
+5. 広告をロードする
+
+#### RakutenADInterstitialのインスタンスをViewController上で作成する
+##### Swift
+```
+var interstitial = RakutenADInterstitial().instantiate()
+```
+
+##### Objective-C
+```
+#import "RakutenRewardSDK/RakutenRewardSDK.h"
+@interface YourviewController : UIViewController
+@property (nonatomic,strong)  RakutenADInterstitial *interstitial;
+@end
+
+@implementation InterstialAdTestViewController
+
+- (void)viewDidLoad {
+    [super viewDidLoad];
+    // Do any additional setup after loading the view.
+    _interstitial = [[RakutenADInterstitial alloc] instantiate];
+}
+@end
+```
+#### locationidを設定する
+##### Swift
+```
+interstitial?.locationId = "abc"
+```
+
+##### Objective-C
+```
+_interstitial.locationId = @"123";
+```
+
+#### 表示するViewControllerを設定する
+##### Swift
+```
+interstitial?.rootViewController = self
+```
+
+##### Objective-C
+```
+_interstitial?.rootViewController = self;
+```
+
+#### (任意) RakutenADInterstitialDelegate を設定する
+##### Swift
+```
+interstitial?.delegate = self
+```
+
+##### Objective-C
+```
+_interstitial.delegate = self;
+```
+
+#### 広告をロードする
+##### Swift
+```
+interstitial?.loadAd()
+```
+
+##### Objective-C
+```
+[_interstitial loadAd];
+```
 
 ## インタースティシャルタイプその他の機能
-
 ### RakutenADInterstitialDelegate
+このデリゲートはインタースティシャル広告イベントのコールバックを提供します。
+##### Swift
+```
+/// Tells the delegate an ad request loaded an ad.
+/// - parameter ad: RakutenADInterstitial
+@objc func interstitialDidReceiveAd(ad: RakutenADInterstitial)
+/// Tells the delegate an ad request failed.
+/// - parameter ad: RakutenADInterstitial, message: Error message, code: RADErrorCod
+@objc func interstitialDidFailToReceiveAd(ad: RakutenADInterstitial, message: String, code: RADErrorCode)
+/// Tells the delegate that an interstitial will be presented.
+/// - parameter ad: RakutenADInterstitial
+@objc optional func interstitialWillPresentScreen(ad: RakutenADInterstitial)
+/// Tells the delegate the interstitial is to be animated off the screen.
+/// - parameter ad: RakutenADInterstitial
+@objc optional func interstitialWillDismissScreen(ad: RakutenADInterstitial)
+/// Tells the delegate the interstitial had been animated off the screen.
+/// - parameter ad: RakutenADInterstitial
+@objc optional func interstitialDidDismissScreen(ad: RakutenADInterstitial)
+/// Tells the delegate that a user click will open another app
+/// (such as the App Store), backgrounding the current app.
+/// - parameter ad: RakutenADInterstitial
+@objc optional func interstitialWillLeaveApplication(ad: RakutenADInterstitial)
+
+extension YourViewController: RakutenADInterstitialDelegate {
+    func interstitialDidReceiveAd(ad: RakutenADInterstitial) {
+        // Callback when interstitial ad received
+    }
+
+    func interstitialDidFailToReceiveAd(ad: RakutenADInterstitial, message: String, code: RADErrorCode) {
+        // Callback if interstitial ad failed
+    }
+
+    func interstitialWillDismissScreen(ad: RakutenADInterstitial) {
+        // Callback before dismiss interstitial ad
+    }
+
+    func interstitialDidDismissScreen(ad: RakutenADInterstitial) {
+        // Callback after dismiss interstitial ad
+    }    
+
+    func interstitialWillLeaveApplication(ad: RakutenADInterstitial) {
+        // Callback when interstitial ad leave application
+    }
+
+    func interstitialWillPresentScreen(ad: RakutenADInterstitial) {
+        // Callback when interstitial ad will present on screen
+    }
+}
+```
+
+##### Objetive-C
+```
+@interface YourTestViewController : UIViewController<RakutenADInterstitialDelegate>
+@end
+
+@implementation InterstialAdTestViewController
+
+- (void)interstitialDidFailToReceiveAdWithAd:(RakutenADInterstitial * _Nonnull)ad message:(NSString * _Nonnull)message code:(enum RADErrorCode)code {
+    NSLog(@"Callback if interstitial ad failed: %@", message);
+}
+
+- (void)interstitialDidReceiveAdWithAd:(RakutenADInterstitial * _Nonnull)ad {
+    NSLog(@"Callback when interstitial ad received");
+}
+
+- (void) interstitialWillDismissScreenWithAd:(RakutenADInterstitial *)ad {
+    NSLog(@"Callback before dismiss interstitial ad");
+}
+
+- (void)interstitialDidDismissScreenWithAd:(RakutenADInterstitial *)ad {
+    NSLog(@"Callback after dismiss interstitial ad");
+}
+
+- (void)interstitialWillPresentScreenWithAd:(RakutenADInterstitial *)ad {
+    NSLog(@"Callback when interstitial ad will present on screen");
+}
+
+- (void)interstitialWillLeaveApplicationWithAd:(RakutenADInterstitial *)ad {
+    NSLog(@"Callback when interstitial ad leave application");
+}
+@end
+```
+
+#### エラーコード
+**RakutenADInterstitialDelegate**で受け取るエラーコードは以下のようになります。
+
+| エラー  | 値 | 説明 |
+|---|---|---|
+| NetworkError | 1001 | ネットワークエラー |
+| NoAvailableAd | 1002 | 広告の供給が止まっています |
+| Unknown | 9999 | 予期せぬエラーが発生しました |
+
 
 
 ## 広告の例
@@ -309,3 +471,5 @@ self.bannerAdView.keyword = @"カバン";
 <img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/banner_large_coupon.png" width="250" height="445">
 <img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/banner_rectangle_bta.png" width="250" height="445">
 <img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/banner_rectangle_coupon.png" width="250" height="445">
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/interstitial_bta.png" width="250" height="445">
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/interstitial_coupon.png" width="250" height="445">
