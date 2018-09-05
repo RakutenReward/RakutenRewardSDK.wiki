@@ -111,6 +111,7 @@ UIView(サイズ width: 320, height: 50) をstoryboard もしくはxibに追加�
 
 
 ## 広告の例
-
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/banner_bta.png" width="250" height="445">
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/banner_coupon.png" width="250" height="445">
 
 
