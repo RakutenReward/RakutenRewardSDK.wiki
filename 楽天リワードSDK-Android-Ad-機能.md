@@ -234,7 +234,7 @@ public class AdSDKViewBannerTestActivity extends Activity implements RakutenAdVi
 | AppCodeMissingError | 1006 | リワードSDKのAppCodeが正しく設定されていません |
 
 
-####　広告のリロード
+#### 広告のリロード
 loadメソッドを呼び出すことで広告をリロードできます
 ```
 radBannerView.load(context);
