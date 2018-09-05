@@ -61,12 +61,12 @@ Ad 機能では広告の最適化のためユーザの位置情報を取得し�
 ## SDKが提供する広告のサイズ
 SDKでは3つのバナータイプとインタースティシャルタイプの広告を提供いたします。
 
-| 広告名  | サイズ | クラス名 |
-|---|---|---|
-| バナー(320x50)  |320 x 50| RakutenADBannerView |
-| バナー(320x100) |320 x 100| RakutenADBannerView |
-| バナー(300x250) |300 x 250| RakutenADBannerView |
-| インタースティシャル |全画面| RakutenADInterstitial |
+| 広告名  | サイズ | クラス名 | 広告タイプ(Swift) | 広告タイプ(Objective-C)|
+|---|---|---|---|
+| バナー(320x50)  |320 x 50| RakutenADBannerView | RAdSize.Banner| RAdSizeBanner |
+| バナー(320x100) |320 x 100| RakutenADBannerView | RAdSize.Large | RAdSizeLarge |
+| バナー(300x250) |300 x 250| RakutenADBannerView | RAdSize.Rectangle | RAdSizeRectangle |
+| インタースティシャル |全画面| RakutenADInterstitial | | |
 
 ## バナータイプの広告を利用する
 広告は60秒自動で更新されます(変更不可)。
@@ -97,19 +97,49 @@ UIView(サイズ width: 320, height: 50) をstoryboard もしくはxibに追加�
 
 ![Add class](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/addclass.png)
 
-
 #### locationid を設定する
+※locationIdは、広告位置を区別してレポートに反映させるために使用します。(現在使用していませんが必須項目にしております)
+
+##### Swift 
+```
+self.bannerAdView.locationId = "YOUR_LOCATION_ID"
+```
+
+##### Objective-C 
+```
+self.bannerAdView.locationId = @"YOUR_LOCATION_ID";
+```
+※locationidは英数字20文字まで利用できます
 
 #### 広告タイプ(サイズ)を設定する
+##### Swift
+```
+self.bannerAdView.adSize = RAdSize.Banner
+self.bannerAdView.adSize = RAdSize.Large
+self.bannerAdView.adSize = RAdSize.Rectangle
+```
+
+##### Objective-C
+```
+self.bannerAdView.adSize = RAdSizeBanner;
+self.bannerAdView.adSize = RAdSizeLarge;
+self.bannerAdView.adSize = RAdSizeRectangle;
+```
 
 #### 広告をロードする
+##### Swift
+```
+```
 
-### コードで追加する場合
-1. RakutenADBannerViewのインスタンスを作成
-2. 作成したインスタンスをViewに追加する
-3. locatioid を設定する
-4. 広告タイプを設定する
-5. 広告をロードする
+##### Objective-C
+```
+```
+
+広告のロードはサイズも指定できます。
+
+
+## コードで追加する場合
+
 
 
 
