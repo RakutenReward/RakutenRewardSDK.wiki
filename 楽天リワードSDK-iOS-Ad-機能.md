@@ -70,21 +70,37 @@ SDKでは3つのバナータイプとインタースティシャルタイプの�
 
 ## バナータイプの広告を利用する
 広告は60秒自動で更新されます(変更不可)。
-### storyboard を利用する場合
+### Storyboard を利用する場合
 1. RakutenADBannerView(UIView) を storyboard　に追加する
-2. 　
-2. locatioid を設定する
-3. 広告タイプを設定する
-4. 広告をロードする
+2. 登録したUIViewをRakutenADBannerViewに設定する
+3. locationid を設定する
+4. 広告タイプ(サイズ)を設定する
+5. 広告をロードする
+
+### コードで追加する場合
+1. プロパティを定義する
+2. インスタンスを作成Viewに追加する
+3 - 5 はStoryboardと共通
+
+## Storyboard を利用する場合
+(以下の例は320x50のバナーになります)
 
 #### RakutenADBannerView を storyboard　に追加する
-(以下の例は320x50のバナーになります)
 UIView(サイズ width: 320, height: 50) をstoryboard もしくはxibに追加する。
 (任意の場所に置くことができます)
 
+![Storyboard](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/storyboard.png)
+
+
+#### 登録したUIViewをRakutenADBannerViewに設定する
+設置したUIViewをXCodeのInspectorよりRakutenADBannerViewに設定する
+
+![Add class](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/addclass.png)
+
+
 #### locationid を設定する
 
-#### 広告タイプを設定する
+#### 広告タイプ(サイズ)を設定する
 
 #### 広告をロードする
 
@@ -94,6 +110,8 @@ UIView(サイズ width: 320, height: 50) をstoryboard もしくはxibに追加�
 3. locatioid を設定する
 4. 広告タイプを設定する
 5. 広告をロードする
+
+
 
 ## バナータイプその他の機能
 ### RakutenADBannerViewDelegate
@@ -107,7 +125,6 @@ UIView(サイズ width: 320, height: 50) をstoryboard もしくはxibに追加�
 横表示の場合は表示されません。また 縦表示から横表示に変えた場合は自動的に閉じます)。
 
 ### RakutenADInterstitialDelegate
-
 
 
 ## 広告の例
