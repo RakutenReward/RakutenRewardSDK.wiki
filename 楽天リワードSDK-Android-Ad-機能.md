@@ -229,10 +229,10 @@ public class AdSDKViewBannerTestActivity extends Activity implements RakutenAdVi
 | エラー  | 値 | 説明 |
 |---|---|---|
 | NetworkError | 1001 | ネットワークエラー |
-| NoAvailableAd | 1002 | 広告が取得できませんでした |
+| NoAvailableAd | 1002 | 広告の供給が止まっています |
 | NoLocationidError | 1005 | locationidが正しく設定されていません |
 | AppCodeMissingError | 1006 | リワードSDKのAppCodeが正しく設定されていません |
-
+| Unknown | 9999 | 予期せぬエラーが発生しました |
 
 #### 広告のリロード
 loadメソッドを呼び出すことで広告をリロードできます
