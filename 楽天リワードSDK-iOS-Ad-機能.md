@@ -80,10 +80,12 @@ SDKでは3つのバナータイプとインタースティシャルタイプの�
 
 ### コードで追加する場合
 1. プロパティを定義する
-2. インスタンスを作成Viewに追加する
+2. インスタンスを作成してViewに追加する
 3. locationid を設定する
 4. 広告タイプ(サイズ)を設定する
 5. 広告をロードする 
+
+3〜5の部分は、Storyboardの4〜6の部分と同じです。
 
 ## Storyboard を利用する場合
 (以下の例は320x50のバナーになります)
@@ -168,10 +170,31 @@ self.bannerAdView.load(AdSize: RAdSize.Rectangle)
 [self.bannerAdView loadWithAdSize:RAdSize.Rectangle];
 ```
 
-## コードで追加する場合
-### プロパティを定義する
+### コードで追加する場合
+#### プロパティを定義する
 
-### 
+##### Swift
+```
+var bannerAdView: RakutenADBannerView
+```
+
+##### Objective-C
+```
+@property (weak, nonatomic) RakutenADBannerView *bannerAdView;
+```
+
+#### インスタンスを作成してViewに追加する
+##### Swift
+```
+self.bannerAdView = RakutenADBannerView(frame: CGRect(x:0, y: 0, width: 320, height: 50))
+self.view.addSubview(self.bannerAdView)
+```
+
+##### Objective-C
+```
+self.bannerAdView = [[RakutenADBannerView alloc] initWithFrame: CGRectMake(0,0,320,50)];
+[self.view addSubview:self.bannerAdView];
+```
 
 ## バナータイプその他の機能
 ### RakutenADBannerViewDelegate
