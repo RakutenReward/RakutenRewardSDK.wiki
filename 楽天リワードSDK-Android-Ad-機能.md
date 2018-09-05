@@ -184,7 +184,7 @@ public interface RakutenAdViewListener {
 }
 ```
 
-| メソッド名  | 記述 |
+| メソッド名  | 説明 |
 |---|---|
 | didReceivedAd | 広告を取得に成功した |
 | didFailedToReceiveAd  | 広告の取得に失敗した |
