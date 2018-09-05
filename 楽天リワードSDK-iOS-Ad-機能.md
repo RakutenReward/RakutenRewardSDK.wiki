@@ -196,16 +196,108 @@ self.bannerAdView = [[RakutenADBannerView alloc] initWithFrame: CGRectMake(0,0,3
 [self.view addSubview:self.bannerAdView];
 ```
 
-## バナータイプその他の機能
-### RakutenADBannerViewDelegate
+### バナータイプその他の機能
+#### RakutenADBannerViewDelegate
+このデリゲートは広告イベントのコールバックを提供します。
 
+```
+/// Tells the delegate an ad request loaded an ad.
+/// - parameter bannerView: RakutenADBannerView
+@objc func didReceiveAd(bannerView: RakutenADBannerView)
+/// Tells the delegate an ad request failed.
+/// - parameter bannerView: RakutenADBannerView, message: Error message, code: RADErrorCode
+@objc func didFailToReceiveAd(bannerView: RakutenADBannerView, message: String, code: RADErrorCode)
+```
 
+| メソッド  | 説明 |
+|---|---|
+| didReceiveAd | 広告を取得に成功した |
+| didFailToReciveAd | 広告の取得に失敗した |
+
+このコールバックを受け取るにはデリゲートを実装してセットする必要があります。 (以下はその例になります)
+
+##### Swift
+```
+class YourViewController : UIViewController {
+    override func viewDidLoad() {
+         super.viewDidLoad()
+         self.bannerAdView.delegate = self
+    }
+}
+
+extension YourViewController : RakutenADBannerViewDelegate {
+    func didReceiveAd(bannerView: RakutenADBannerView) {
+    }
+
+    func didFailedToRecveiveAd(bannerView: RakutenADBannerView, message: String, code: RADErrorCode) {
+    }
+}
+```
+
+##### Objective-C
+```
+#import "RakutenRewardSDK/RakutenRewardSDK.h"
+
+@interface YourViewController : UIViewController<RakutenADBannerViewDelegate> {
+
+}
+
+@implementation YourViewController {
+    -(void)viewDidLoad {
+         [super viewDidLoad];
+         self.bannerAdView.delegate = self;
+    }
+
+    - (void)didReceiveAdWithBannerView:(RakutenADBannerView * _Nonnull)bannerView {
+    }
+
+    - (void)didFailToReceiveAdWithBannerView:(RakutenADBannerView * _Nonnull)bannerView message:(NSString * _Nonnull)message code:(enum RADErrorCode)code {
+    }
+}
+```
+
+#### エラーコード
+**didFailToReceiveAdWithBannerView**で受け取るエラーコードは以下のようになります。
+
+| エラー  | 値 | 説明 |
+|---|---|---|
+| NetworkError | 1001 | ネットワークエラー |
+| NoAvailableAd | 1002 | 広告の供給が止まっています |
+| Unknown | 9999 | 予期せぬエラーが発生しました |
+
+#### 広告のリロード
+loadメソッドを呼び出すことで広告をリロードできます。
+
+##### Swift
+```
+self.bannerAdView.load()
+```
+
+##### Objective-C
+```
+[self.bannerAdView load];
+```
+
+#### サーチクーポンを利用する
+楽天リワードSDKの広告では検索ワードに連動した広告(クーポン)を配信しております。 特定のワードやユーザ入力に連動した広告を出す場合は以下のメソッドを使って検索ワードを更新します。
+
+##### Swift
+```
+self.bannerAdView.keyword = "カバン"
+```
+
+##### Objective-C
+```
+self.bannerAdView.keyword = @"カバン";
+```
+
+※設定をしてもサーチクーポンが必ず表示されることはありません。
 
 ## インタースティシャルタイプの広告を提供する
+インタースティシャル広告を実装する手順は以下になります (インタースティシャル広告は縦表示のみをサポートします。横表示の場合は表示されません。また 縦表示から横表示に変えた場合は自動的に閉じます)。
+
 
 ## インタースティシャルタイプその他の機能
-インタースティシャル広告を実装する手順は以下になります (インタースティシャル広告は縦表示のみをサポートします。
-横表示の場合は表示されません。また 縦表示から横表示に変えた場合は自動的に閉じます)。
 
 ### RakutenADInterstitialDelegate
 
