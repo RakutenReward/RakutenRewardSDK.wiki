@@ -50,9 +50,42 @@ SDK は実機及びシミュレータに対応した、ユニバーサル�
 3. 下記のスクリプトを追加(サンプルアプリからコピー可能)
 ※スクリプト内で使用している${TARGET_BUILD_DIR}等の環境変数がセットされていることをご確認ください。
 
+![script](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/script.png)
+
+```
+# Create log to check environment variables
+env > env.log
+
+UNIVERSAL_OUTPUTFOLDER=${BUILD_DIR}/${CONFIGURATION}-universal
+FRAMEWORK_NAME=RakutenRewardSDK
+
+# Build Device and Simulator versions
+xcodebuild -target "${PROJECT_NAME}" ONLY_ACTIVE_ARCH=NO -configuration ${CONFIGURATION} -sdk iphoneos  BUILD_DIR="${BUILD_DIR}" BUILD_ROOT="${BUILD_ROOT}" build
+xcodebuild -target "${PROJECT_NAME}" -configuration ${CONFIGURATION} -sdk iphonesimulator ONLY_ACTIVE_ARCH=NO BUILD_DIR="${BUILD_DIR}" BUILD_ROOT="${BUILD_ROOT}" build
+
+# make sure the output directory exists
+mkdir -p "${UNIVERSAL_OUTPUTFOLDER}"
+
+# 1. Copy the iphone device's framework structure to the universal folder
+cp -R "${BUILD_DIR}/${CONFIGURATION}-iphoneos/${FRAMEWORK_NAME}.framework" "${UNIVERSAL_OUTPUTFOLDER}/"
+
+# 2. Copy the Modules content from simulator's framework to universal folder
+cp -R "${BUILD_DIR}/${CONFIGURATION}-iphonesimulator/${FRAMEWORK_NAME}.framework/Modules/${FRAMEWORK_NAME}.swiftmodule/x86_64.swiftmodule" "${UNIVERSAL_OUTPUTFOLDER}/${FRAMEWORK_NAME}.framework/Modules/${FRAMEWORK_NAME}.swiftmodule/"
+
+
+# 3. Create universal binary file using lipo and place the combined executable in the copied framework directory
+lipo -create -output "${UNIVERSAL_OUTPUTFOLDER}/${FRAMEWORK_NAME}.framework/${FRAMEWORK_NAME}" "${BUILD_DIR}/${CONFIGURATION}-iphonesimulator/${FRAMEWORK_NAME}.framework/${FRAMEWORK_NAME}" "${BUILD_DIR}/${CONFIGURATION}-iphoneos/${FRAMEWORK_NAME}.framework/${FRAMEWORK_NAME}"
+
+# 4. Copy the framework to the project's directory
+cp -R "${UNIVERSAL_OUTPUTFOLDER}/${FRAMEWORK_NAME}.framework" "${PROJECT_DIR}"
+
+# 5. Open the project's directory in Finder
+open "${PROJECT_DIR}"
+```
+
 ## Info.plist
 Ad 機能では広告の最適化のためユーザの位置情報を取得しております。 位置情報を取得するため、
-**Info.plist**に位置情報
+**Info.plist**に位置情報を取得するための設定を追加します。
 
 ```
 <key>NSLocationWhenInUseUsageDescription</key>
@@ -62,7 +95,7 @@ Ad 機能では広告の最適化のためユーザの位置情報を取得し�
 SDKでは3つのバナータイプとインタースティシャルタイプの広告を提供いたします。
 
 | 広告名  | サイズ | クラス名 | 広告タイプ(Swift) | 広告タイプ(Objective-C)|
-|---|---|---|---|
+|---|---|---|---|---|
 | バナー(320x50)  |320 x 50| RakutenADBannerView | RAdSize.Banner| RAdSizeBanner |
 | バナー(320x100) |320 x 100| RakutenADBannerView | RAdSize.Large | RAdSizeLarge |
 | バナー(300x250) |300 x 250| RakutenADBannerView | RAdSize.Rectangle | RAdSizeRectangle |
@@ -371,6 +404,16 @@ interstitial?.loadAd()
 ## インタースティシャルタイプその他の機能
 ### RakutenADInterstitialDelegate
 このデリゲートはインタースティシャル広告イベントのコールバックを提供します。
+
+| メソッド  | 説明 |
+|---|---|
+| interstitialDidReceiveAd |  広告を受け取ることに成功した |
+| interstitialDidFailToReceiveAd | 広告を受け取ることに失敗した |
+| interstitialWillPresentScreen | インタースティシャル広告が表示される時 |
+| interstitialWillDismissScreen | インタースティシャル広告が閉じる時 |
+| interstitialDidDismissScreen |  インタースティシャル広告が閉じた時　|
+| interstitialWillLeaveApplication | インタースティシャル広告がアプリ〜ションから削除される時 |
+
 ##### Swift
 ```
 /// Tells the delegate an ad request loaded an ad.
