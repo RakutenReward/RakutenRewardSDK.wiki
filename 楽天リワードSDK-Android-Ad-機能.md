@@ -17,6 +17,7 @@
 ### build.gradle を修正する
 楽天リワードSDKのAd機能では、いくつかの Google Play Service ライブラリを使用しています。
 (バージョンは11以上を推奨します)
+
 例)
 
 ```
@@ -130,6 +131,8 @@ SDKでは3つのバナータイプとインタースティシャルタイプの�
 | バナー(300x250) |300 x 250| jp.co.rakuten.reward.rewardsdk.ui.ads.layout.RakutenADBannerView |
 | インタースティシャル |全画面| jp.co.rakuten.reward.rewardsdk.ui.ads.layout.RakutenADInterstitial |
 
+※ RADBannerView というクラスがありますがこちらは非推奨となっています。
+
 ## バナータイプの広告を利用する
 広告は60秒自動で更新されます(変更不可)。
 
@@ -157,10 +160,13 @@ SDKでは3つのバナータイプとインタースティシャルタイプの�
  />
 </RelativeLayout>
 ```
-rakutenreward:locationId, rakutenreward:adSize は必ずしてしてください。
+rakutenreward:locationId, rakutenreward:adSize は必ず指定してください。
 
 ※locationIdは、広告位置を区別してレポートに反映させるために使用します。(現在使用していませんが必須項目にしております)
 
+※locationIdは英数字20文字まで使用可能です。
+
+※rakutenreward:adSizeは、**BANNER**、 **LARGEBANNER**、 **RECTANGLE**が使用可能です。
 
 ### コードで追加する場合
 
@@ -176,6 +182,9 @@ bannerView.load();
 ### その他の機能
 #### RakutenAdViewListener
 このリスナーは広告イベントのコールバックを提供します。
+
+※こちらのクラスはインタースティシャル広告でもご使用できます。
+使い方は同様です。
 
 ```
 public interface RakutenAdViewListener {
@@ -242,6 +251,7 @@ radBannerView.load(context);
 
 ####  サーチクーポンを利用する
 楽天リワードSDKの広告では検索ワードに連動した広告(クーポン)を配信しております。
+
 特定のワードやユーザ入力に連動した広告を出す場合は以下のメソッドを使って検索ワードを更新します。
 
 ```
@@ -252,6 +262,7 @@ radBannerView.setSearchWord("カバン");
 
 ## インタースティシャルタイプの広告を提供する
 インタースティシャル広告を実装する手順は以下になります
+
 (インタースティシャル広告は縦表示のみをサポートします。横表示の場合は表示されません。また
 縦表示から横表示に変えた場合は自動的に閉じます)。
 
