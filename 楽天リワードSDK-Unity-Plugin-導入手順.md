@@ -22,6 +22,8 @@ Android 4への組み込みは可能ですがリワードサービスを利用�
 プラグインを取り込みましたら、下記のように任意のGameObject に RakutenReward.cs をアタッチして
 iOS/Android の各 AppCode(開発者ポータルでのAppKey) を入力してください。
 
+![AppCode](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Unity/appcode.png)
+
 ## 初期化処理
 下記のように、任意の箇所でRakutenReward クラスの GetInstance メソッドを呼び、リワードサービスの
 初期化を行なってください。
