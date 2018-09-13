@@ -60,13 +60,122 @@ SDK は モーダル及びバナーの通知 UI を用意していま�
 |  カスタム  |  開発者側で任意のUIを設定できます  |
 |  通知なし  |  通知UIは表示されません  |
 
-##
+## ポータルの表示
+SDK はポータルと呼ばれる Web ページを用意しています。
+ユーザはポータルにアクセスすることで、ミッションの情報や自身のポイント数等を確認することができます。
+下記のメソッドを呼ぶこ とで、ポータルを表示させることができます。
+
+※ リワード SDK ではユーザがミッションの達成状況などを確認するためにリワードポータルへアクセスする手段の提供をお願いしております
+
+```
+RakutenReward.GetInstance().OpenPortal();
+```
+
+## ポイント未獲得件数について
+ユーザがミッションを達成したもののポイントが未獲得となっている場合、ポイント未獲得件数を
+ユーザに示すようにしてください。ポイント未獲得件数は下記のように取得することができます。
+
+```
+int count = RakutenReward.GetInstance().GetUnclaimedCount();
+```
+
+## iOS 向けの設定
+リワードSDKの iOS は Swift Frameworkを使用しております。
+それによりXCode側で設定が必要になります。
+### Embedded Frameworks の設定
+Unity プロジェクトを iOS 向けにエクスポートしたら、下記のように Xcode 上にて”Embedded Frameworks”の欄に RakutenRewardSDK.framework を追加してください。
+
+### Swift Library の設定
+下記のように **Always Embed Swift Standard Libraries** を YES に 設定してください。
+
+### ATSの設定
+SDK を使用する上で、いくつかのドメインに対して ATS の設定が必要になります。 
+下記のドメイン に対して、ATS の例外設定を追加してください。 
+(こちらに設定している理由は広告主様のページがSSL設定をしていないケースがあるからです)
+
+* jp
+* net
+
+### App Store へのアップロード時の設定
+iOS SDK は実機及びシミュレータに対応した、ユニバーサルフレームワークの形式を取っていま す。そのためアプリをアーカイブして iTunes Connect にアップロードする際、simulator 用の architecture が含まれていることによるエラーが発生する場合があります。その際は下記のように simulator 用の architecture をビルドから除外する設定を追加してください。
+
+1. Xcodeの"Build Phase" を選択
+2. 左上の+ボタンから"New Run Script Phase" を選択
+3. 下記のスクリプトを追加
+
+※スクリプト内で使用している${TARGET_BUILD_DIR}等の環境変数がセットされていることをご 確認ください
+※ビルド後に Simulator でテストを行う際は、再度 Unity から Xcode へプロジェクトをエクスポート してください
+
+```
+#!/bin/sh
+# This script loops through the SDK embedded in the application and removes simulator's architectures.
+# Output environment variables
+env > env.txt
+# SDK search path for project source directory
+APP_PATH_SRC="${PROJECT_DIR}"
+# SDK search path for build destination directory
+APP_PATH_DST="${TARGET_BUILD_DIR}/${WRAPPER_NAME}" echo "APP_PATH_SRC: $APP_PATH_SRC"
+echo "APP_PATH_DST: $APP_PATH_DST"
+# Search SDK from destination path first. If not found, search from source path.
+find "$APP_PATH_DST" "$APP_PATH_SRC" -name 'RakutenRewardSDK.framework' -type d | while read -r FRAMEWORK
+do
+echo "FRAMEWORK: $FRAMEWORK"
+FRAMEWORK_EXECUTABLE_NAME=$(defaults read "$FRAMEWORK/Info.plist" CFBundleExecutable) FRAMEWORK_EXECUTABLE_PATH="$FRAMEWORK/$FRAMEWORK_EXECUTABLE_NAME" echo "Executable is $FRAMEWORK_EXECUTABLE_PATH"
+EXTRACTED_ARCHS=()
+for ARCH in $ARCHS
+do
+echo "Extracting $ARCH from $FRAMEWORK_EXECUTABLE_NAME" lipo -extract "$ARCH" "$FRAMEWORK_EXECUTABLE_PATH" -o "$FRAMEWORK_EXECUTABLE_PATH-$ARCH" EXTRACTED_ARCHS+=("$FRAMEWORK_EXECUTABLE_PATH-$ARCH") done
+         
+             echo "Merging extracted architectures: ${ARCHS}"
+lipo -o "$FRAMEWORK_EXECUTABLE_PATH-merged" -create "${EXTRACTED_ARCHS[@]}" rm "${EXTRACTED_ARCHS[@]}"
+echo "Replacing original executable with thinned version"
+merged"
+rm "$FRAMEWORK_EXECUTABLE_PATH"
+mv "$FRAMEWORK_EXECUTABLE_PATH-merged" "$FRAMEWORK_EXECUTABLE_PATH"
+# If SDK found in destination path, no need to proceed to next loop.
+break done       
+```
 
 
+## Android 向けの設定
+### 依存関係の設定
+こちらはエクスポートプロジェクトでAndroid Studioのプロジェクトにエクスポートした上での設定になります。
+Unityから直接ビルドされる場合は、別途下部(AndroidのアプリをUnityのみでビルドしたい)を参照してください。
+AndroidSDKでは、AppCompatActivityを使用しているため、下記のようにbuild.gradleのdependencies
+appcompat-v7を追加します。
 
+```
+dependencies {
+compile fileTree(dir: 'libs', include: ['*.jar']) compile(name: 'RakutenRewardUnity-release', ext:'aar') compile 'com.android.support:appcompat-v7:25.2.0'
+}
+```
 
+### ProGuardの設定　
+SDK の一部のコードに対し ProGuard の例外設定を行う必要があるため、
+下記を ProGuard 設定ファイル (例: proguard-user.txt) に追記し、
+Assets/Plugins/Android 下に配置してください(サンプルアプリ参照)。
 
+```
+-keepattributes *Annotation*
+-keepattributes Signature
+-keep class jp.co.rakuten.reward.rewardsdk.api.** {
+public <fields>;
+public <methods>;
+}
+-keep public enum jp.co.rakuten.reward.rewardsdk.api.status.** { **[] $VALUES;
+public *;
+}
+```
 
+Google Play Service SDK をご使用でない場合、上記に加えて下記を 追記してください。
+```
+-dontwarn jp.co.rakuten.reward.rewardsdk.**
+```
 
+### AndroidのアプリをUnityのみでビルドしたい
+Android 向けの設定として一度 Android Studio のプロジェクトとしてエクスポートする方法を説明いたしましたが
+以下の方法などでエクスポートすることなくビルドすることが可能です。
 
-
+* Unity gradle の設定をオーバライドする
+* [Play Services Resolver for Unity](https://github.com/googlesamples/unity-jar-resolver)を使って
+Googleのライブラリの依存を解消する
