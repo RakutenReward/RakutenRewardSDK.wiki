@@ -15,8 +15,13 @@ Android 4への組み込みは可能ですがリワードサービスを利用�
 ## プラグインをプロジェクトに取り込む
 下記のようにRakutenRewardSDKPlugin.unitypackageをダブルクリックし、ご自身のUnityプロジェクトに取り組んでください。
 
+![Import package](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Unity/packageimport.png)
+
+![Import package](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Unity/dependencies.png)
+
 下記のように、Assets 内にプラグイン関連ファイルがインポートされたことを確認してください。
 
+![Import package](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Unity/assets.png)
 
 ## AppCodeの設定
 プラグインを取り込みましたら、下記のように任意のGameObject に RakutenReward.cs をアタッチして
@@ -50,6 +55,10 @@ RakutenReward.getInstance().logAction(actionCode);
 ### 通知UI
 ユーザがアクションを実行してミッションが達成されると、通知 UI が表示されます。 
 SDK は モーダル及びバナーの通知 UI を用意しています。
+
+![Modal](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Unity/modal.png)
+
+![Modal](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Unity/banner.png)
 
 
 ### 通知タイプ
@@ -87,6 +96,8 @@ int count = RakutenReward.GetInstance().GetUnclaimedCount();
 ### Embedded Frameworks の設定
 Unity プロジェクトを iOS 向けにエクスポートしたら、下記のように Xcode 上にて”Embedded Frameworks”の欄に RakutenRewardSDK.framework を追加してください。
 
+![SDK Import](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/sdkimport.png)
+
 ### Swift Library の設定
 下記のように **Always Embed Swift Standard Libraries** を YES に 設定してください。
 
@@ -97,6 +108,8 @@ SDK を使用する上で、いくつかのドメインに対して ATS �
 
 * jp
 * net
+
+![Swift Libray](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/alwaysswift.png)
 
 ### App Store へのアップロード時の設定
 iOS SDK は実機及びシミュレータに対応した、ユニバーサルフレームワークの形式を取っていま す。そのためアプリをアーカイブして iTunes Connect にアップロードする際、simulator 用の architecture が含まれていることによるエラーが発生する場合があります。その際は下記のように simulator 用の architecture をビルドから除外する設定を追加してください。
