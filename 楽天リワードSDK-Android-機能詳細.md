@@ -1,11 +1,11 @@
 # APIドキュメンテーション
 バージョン2.2.1
 
-([https://reward.rakuten.co.jp/documentation/apidocs/Android/2.2.1/javadoc/index.html](リンク))
+([JavaDoc API SDK 2.2.1](https://reward.rakuten.co.jp/documentation/apidocs/Android/2.2.1/javadoc/index.html))
 
 バージョン2.3
 
-([https://reward.rakuten.co.jp/documentation/apidocs/Android/2.3/javadoc/index.html](リンク))
+([JavaDoc API SDK 2.3](https://reward.rakuten.co.jp/documentation/apidocs/Android/2.3/javadoc/index.html))
 
 # 詳細な機能について
 ## RakutenRewardクラス
