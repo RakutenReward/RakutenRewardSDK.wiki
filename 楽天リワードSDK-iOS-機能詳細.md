@@ -4,6 +4,7 @@
 ([iOS API Ver 3.2.2](https://reward.rakuten.co.jp/documentation/apidocs/iOS/3.2.2/doc/index.html))
 
 バージョン5.1
+
 ([iOS API Ver 5.1](https://reward.rakuten.co.jp/documentation/apidocs/iOS/5.0.0/doc/index.html))
 
 
