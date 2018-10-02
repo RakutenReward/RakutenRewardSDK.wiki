@@ -15,7 +15,7 @@ SDKのダウンロードリンクになります。
 ## 楽天リワードSDKサンプルアプリソースコードのダウンロード
 
 ### Android
-* Android (バージョン 2.3用)([ダウンロード](https://reward.rakuten.co.jp/documentation/sample/NewSDK/android_sample_app.zip))
+* Android (バージョン 2.3用) ([ダウンロード](https://reward.rakuten.co.jp/documentation/sample/NewSDK/android_sample_app.zip))
 
 ### iOS
 * Swift (バージョン 3.3.1用) ([ダウンロード](https://reward.rakuten.co.jp/documentation/sdk/iOS/RakutenRewardSDK_ver3.3.1.zip))
