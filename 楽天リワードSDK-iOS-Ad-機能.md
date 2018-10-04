@@ -42,6 +42,35 @@ SDK を使用する上で、いくつかのドメインに対して ATS �
 ## SDK の初期化
 SDKの初期化に関しましては、[楽天リワードSDK導入マニュアル](https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK-iOS-%E5%B0%8E%E5%85%A5%E6%89%8B%E9%A0%86)を参照してください。
 
+※こちらはリワードSDKのミッション機能を使う場合になります。ネイティブAdの機能のみを使う場合は以下を呼び出します。
+
+##### Swift
+```
+import RakutenRewardSDK
+
+class AppDelegate : UIResponder, UIAppliationDelegate {
+      func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: Any]?) → Bool {
+            RakutenRewardAds.sharedInstance.initialize(appCode: "YOUR_APP_CODE")
+      }
+     func applicationWillEnterForeground(_ application: UIApplication) {
+             RakutenRewardAds.sharedInstance.initialize(appCode: "YOUR_APP_CODE")
+     }
+}
+```
+##### Objective-C
+```
+#import <RakutenRewardSDK/RakutenRewardSDK.h>
+
+-(BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
+       [[RakutenRewardAds sharedInstance] initializeWithAppCode: "YOUR_APP_CODE"];
+       return YES;
+}
+
+-(void)applicationWillEnterForeground:(UIApplication *)application {
+        [[RakutenRewardAds sharedInstance] initializeWithAppCode: "YOUR_APP_CODE"];
+}
+```
+
 ## App Store へのアップロード時の設定について
 SDK は実機及びシミュレータに対応した、ユニバーサルフレームワークの形式を取っています。 そのためアプリをアーカイブして iTunes Connect にアップロードする際、 simulator 用の architecture が 含まれていることによるエラーが発生する場合があります。 その際は下記のように simulator 用の architecture をビルドから除外する設定を追加してください。
 
