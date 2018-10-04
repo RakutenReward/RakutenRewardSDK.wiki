@@ -5,8 +5,6 @@
 (2018/09/17) Android 4.x に対するサポートを終了いたします。
 楽天リワードSDKバージョン2.3ではAndroid 4向けアプリの組み込みは可能ですが、ユーザはリワードサービスを利用できません。
 
-[ダウンロードページリンク](https://reward.rakuten.co.jp/documentation/newsdk-download-links.php)
-
 ***
 
 ## SDKをAndroidのプロジェクトにインポートする
