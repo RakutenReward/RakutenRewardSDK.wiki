@@ -6,11 +6,12 @@
 
 | プラットフォーム  | サポート |
 |---|---|
-| Android  | iOS 8, Xcode 9.3 以上 |
-| iOS  | Android 4.1以上 |
+| Android  | Android 4.1以上 |
+| iOS  |  iOS 8, Xcode 9.3 以上 |
 
 2018/09/17 Android 4.x のサポートを終了いたします。Unity Plugin バージョン 1.0.6 では
 Android 4への組み込みは可能ですがリワードサービスを利用することができません。
+2018/10/05 XCode 10 のサポートをバージョン1.1以降で始めました。XCode 10ごご利用の場合はバージョン1.1をご利用ください。
 
 ## プラグインをプロジェクトに取り込む
 下記のようにRakutenRewardSDKPlugin.unitypackageをダブルクリックし、ご自身のUnityプロジェクトに取り組んでください。
