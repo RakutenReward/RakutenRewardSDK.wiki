@@ -95,6 +95,13 @@ SDKの一部のコードに対し、ProGuardの例外設定を行う必要があ
 ## SDK の初期化
 SDKの初期化に関しましては、[楽天リワードSDK導入マニュアル](https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK-Android-%E5%B0%8E%E5%85%A5%E6%89%8B%E9%A0%86)を参照してください。
 
+※こちらはリワードSDKのミッション機能を使う場合になります。ネイティブAdの機能のみを使う場合は以下を呼び出します。
+
+```
+RakutenRewardAds.initialize("YOUR_APP_CODE");
+```
+こちらは広告のUIを利用する前, ActivityのonCreateなどで呼ぶ必要があります。
+
 ## Android 6 のパーミッションの設定について
 Ad 機能では広告の最適化のためユーザの位置情報を取得しております。
 位置情報を取得するため、Android 6　以上ではランタイムで権限を取得する必要があります。
