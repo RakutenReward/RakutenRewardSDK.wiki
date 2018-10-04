@@ -11,9 +11,9 @@
 
 ## SDKをAndroidのプロジェクトにインポートする
 
-### SDK(jarファイル)をプロジェクトにコピーする
+### SDK(jar, aarファイル)をプロジェクトにコピーする
 以下ではlibsフォルダーにコピーしています
-
+※ バージョン 5.2よりjarからaarに変更になりました
 
 ### build.gradle を修正する
 SDKは Google の appcompat-v7 ライブラリを使用しています。
