@@ -14,7 +14,7 @@ Objective-C, Objective-C++をご利用の場合は別途Swift用の設定が必�
 
 3.0.0に関しましては、2018/5/9 に提供を終了いたしました。
 
-[ダウンロードページリンク](https://reward.rakuten.co.jp/documentation/newsdk-download-links.php)
+[ダウンロードページリンク](https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)
 
 ## SDKをプロジェクトにインポートする
 "RakutenRewardSDK.framework" を "Embed Framework"　に追加する。
