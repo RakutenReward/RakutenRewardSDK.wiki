@@ -21,7 +21,7 @@ SDKは Google の appcompat-v7 ライブラリを使用しています。
 ```
 dependencies {    
    implementation files('libs/rakutenreward-2.3.jar')      
-   implementation 'com.android.support:support-v4:27.0.0'     
+   implementation 'com.android.support:appcompat-v7:27.0.0'     
 }
 ```
  
