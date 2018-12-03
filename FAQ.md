@@ -53,5 +53,6 @@ UnityのAndroidのプラグインをご利用の場合にすでに他のライ�
 SSL/TSLのサポートバージョンによるセキュリティリスクのため、2018/09/17 をもちましてAndroid4系のサービス提供を終了いたします。開発者様におかれましては, Android 4のアプリをサポートする場合 SDKは組み込むことができますが、Android 4をご利用のユーザ様はリワードサービスをご利用になることができません。
 
 <h3 id="locationapi">位置情報の取得について</h3>
-リワードSDKでは広告の最適化のため位置情報の取得を行なっていますが、ユーザ様のみならず開発社様側で位置情報のパーミッションやAPIを呼び出したくない場合、オフにすることができます。詳しくは [詳細機能](https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK-iOS-%E6%A9%9F%E8%83%BD%E8%A9%B3%E7%B4%B0)の(位置情報の設定について)をご覧ください。
+リワードSDKでは広告の最適化のため位置情報の取得を行なっていますが、ユーザ様のみならず開発社様側で位置情報のパーミッションやAPIを呼び出したくない場合、オフにすることができます。詳しくは iOSは[詳細機能(iOS)](https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK-iOS-%E6%A9%9F%E8%83%BD%E8%A9%B3%E7%B4%B0)の(位置情報の設定について), Android は[詳細機能(Android)](https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK-Android-%E6%A9%9F%E8%83%BD%E8%A9%B3%E7%B4%B0)
+をご覧ください。
 
