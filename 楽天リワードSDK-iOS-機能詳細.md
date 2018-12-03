@@ -1,4 +1,7 @@
 # APIドキュメンテーション
+バージョン5.2.2
+([iOS API Ver 5.2.2](https://reward.rakuten.co.jp/documentation/rewardsdk/apidocs/iOS/5.2.2/doc/index.html))
+
 バージョン5.2
 ([iOS API Ver 5.2](https://reward.rakuten.co.jp/documentation/rewardsdk/apidocs/iOS/5.2/doc/index.html))
 
@@ -222,3 +225,21 @@ RakutenReward.sharedInstance.openSignin()
 ```
 [[RakutenReward sharedInstance] openSignin];
 ```
+
+## 位置情報の設定について
+楽天リワードでは広告の最適化のため位置情報の取得を行なっていますが、これを開発者様側の設定でオフにすることが
+可能です。
+
+### Swift
+```
+RewardConfiguration.enableManualLocationPermissionRequest = true
+RakutenReward.sharedInstance.startSession(appCode: "YOUR_APPLICATION_KEY")
+```
+
+### Objective-C
+```
+[RewardConfiguration setEnableManualLocationPermissionRequest:YES];
+[[RakutenReward sharedInstance] startSessionWithAppCode:@"YOUR_APPLICATION_KEY"];
+```
+
+これらのAPIはリワードSDKの初期化の前に呼び出す必要があります。
