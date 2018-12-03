@@ -1,4 +1,7 @@
 # APIドキュメンテーション
+バージョン4.2.1
+([JavaDoc API SDK 4.2.1](https://reward.rakuten.co.jp/documentation/rewardsdk/apidocs/Android/4.2.1/javadoc/index.html))
+
 バージョン4.2
 ([JavaDoc API SDK 4.2](https://reward.rakuten.co.jp/documentation/rewardsdk/apidocs/Android/4.2/javadoc/index.html))
 
@@ -171,6 +174,9 @@ public void onSDKStateChanged(Status status) {
 ```
 RakutenReward.getInstance().openSignin();
 ```
-
-
-
+## 位置情報の設定について
+楽天リワードでは広告の最適化のため位置情報の取得を行なっていますが、これを開発者様側の設定でオフにすることが 可能です。
+```
+RewardConfiguration.getInstance().setLocation(false);
+```
+このAPIはリワードSDKの初期化の前に呼び出す必要があります。
