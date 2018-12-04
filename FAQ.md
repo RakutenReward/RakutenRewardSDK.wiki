@@ -60,6 +60,6 @@ SSL/TSLのサポートバージョンによるセキュリティリスクのた�
 
 <h3 id="#sdkstop">SDKの解除およびミッション停止について</h3>
 御社サービス都合等で、SDKのご利用を終了ないしはミッションを停止したい場合につきましては、大変お手数ではございますが遅くとも15営業日前までに必ずご連絡ください。
-詳しくは(<a href="https://rak.box.com/s/g9u7om385f4n65olmnkhwwpiiqubakdf">ご利用規約</a>)および(<a href="https://rak.box.com/s/4u3m32csde8tburl1gd8rjphx6astggd"詳細なフロー</a>)をご確認ください。
+詳しくは(<a href="https://rak.box.com/s/g9u7om385f4n65olmnkhwwpiiqubakdf">ご利用規約</a>)および(<a href="https://rak.box.com/s/4u3m32csde8tburl1gd8rjphx6astggd">詳細なフロー</a>)をご確認ください。
 
 お問い合わせ先：各営業担当　または　(<a href="https://reward.faq.rakuten.ne.jp/app/ask/">弊社お問い合わせ窓口</a>)まで
