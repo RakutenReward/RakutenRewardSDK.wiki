@@ -13,6 +13,9 @@
 - [位置情報の取得について](#locationapi)
 - [SDKの解除およびミッション停止について](#sdkstop)
 
+
+***
+
 <h3 id="swiftsetting"> iOS, Objective-Cでアプリを開発していますがSwiftの設定が必要なのはなぜですか？</h3>
 楽天リワードSDKは最新版のSwiftで書かれたUniversal Frameworkです。
 アプリをObjective-Cで開発されている場合はSwiftのコンパイル設定などが必要になります。詳しくはドキュメントをご参照ください。
@@ -58,8 +61,8 @@ SSL/TSLのサポートバージョンによるセキュリティリスクのた�
 (<a href="https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK-Android-%E6%A9%9F%E8%83%BD%E8%A9%B3%E7%B4%B0">詳細機能(Android)</a>)
 をご覧ください。
 
-<h3 id="#sdkstop">SDKの解除およびミッション停止について</h3>
-御社サービス都合等で、SDKのご利用を終了ないしはミッションを停止したい場合につきましては、大変お手数ではございますが遅くとも15営業日前までに必ずご連絡ください。
-詳しくは(<a href="https://rak.box.com/s/g9u7om385f4n65olmnkhwwpiiqubakdf">ご利用規約</a>)および(<a href="https://rak.box.com/s/4u3m32csde8tburl1gd8rjphx6astggd">詳細なフロー</a>)をご確認ください。
+<h3 id="sdkstop">SDKの解除およびミッション停止について</h3>
+御社サービス都合等で、SDKのご利用を終了ないしはミッションを停止したい場合につきましては、大変お手数ではございますが<b><u>遅くとも15営業日前までに</u></b>必ずご連絡ください。
+詳しくは<a href="https://rak.box.com/s/g9u7om385f4n65olmnkhwwpiiqubakdf">ご利用規約</a>および<a href="https://rak.box.com/s/4u3m32csde8tburl1gd8rjphx6astggd">詳細なフロー</a>をご確認ください。
 
-お問い合わせ先：各営業担当　または　(<a href="https://reward.faq.rakuten.ne.jp/app/ask/">弊社お問い合わせ窓口</a>)まで
+お問い合わせ先：**各営業担当**　または　<a href="https://reward.faq.rakuten.ne.jp/app/ask/">**弊社お問い合わせ窓口**</a>まで
