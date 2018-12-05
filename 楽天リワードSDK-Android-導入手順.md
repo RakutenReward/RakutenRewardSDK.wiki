@@ -7,6 +7,9 @@
 
 [ダウンロードページリンク](https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)
 
+※バージョン4.2よりMavenをサポート致しました。gradleをご利用の方はSDKをAndroidのプロジェクトにインポートする(gradle) 
+をご利用ください。
+
 ***
 
 ## SDKをAndroidのプロジェクトにインポートする
@@ -39,6 +42,19 @@ dependencies {
 
 10以上のバージョンをサポート、Ad SDKの機能をご利用の場合11以上を推奨いたします。
 
+## SDKをAndroidのプロジェクトにインポートする(gradle) 
+RewardSDKはMavenをサポートしております。
+build.gradleに以下の記述をすることでバージョンの管理が可能です。
+
+```
+repositories { 
+     maven { url "https://raw.github.com/Rakuten-Reward-SDK/Reward-SDK-Android/master" }
+}
+
+dependencies {
+     implementation 'jp.co.rakuten.reward.rewardsdk:rewardsdk:+'
+}
+```
 
 ### AndroidManifest.xml の編集
 SDKはインターネットへのアクセスを必要とするため、下記のパーミッションを追記してください。
