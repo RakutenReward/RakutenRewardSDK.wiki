@@ -22,6 +22,23 @@ Objective-C, Objective-C++をご利用の場合は別途Swift用の設定が必�
 
 ![import](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/sdkimport.png)
 
+## CocoaPodsを利用する場合
+SDKを直接ダウンロードしてインポートする代わりに、CocoaPodsを利用することもできます。
+(ただしバージョン5.2.2以降)
+
+ソースとして[Reward-SDK-iOS](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS.git)
+'https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS.git' を追加していただき
+下記のようにPodfileに記述します。
+
+```
+source 'https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS.git'
+ 
+target 'NewRewardSDKSampleAppSwift' do
+  use_frameworks!
+  # Pods for NewRewardSDKSampleAppSwift
+pod 'RakutenRewardSDK'
+end
+```
 
 ## Objective-Cでアプリケーションを開発する場合
 Swift の Framework を読み込むために”Build Settings”で Swift のコンパイルに関する設定をする必要が
