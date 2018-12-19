@@ -123,6 +123,7 @@ iOS SDK は実機及びシミュレータに対応した、ユニバーサ
 ※ビルド後に Simulator でテストを行う際は、再度 Unity から Xcode へプロジェクトをエクスポート してください
 
 ```
+# Type a script or drag a script file from your workspace to insert its path.
 #!/bin/sh
 # This script loops through the SDK embedded in the application and removes simulator's architectures.
 # Output environment variables
@@ -143,17 +144,20 @@ EXTRACTED_ARCHS=()
 for ARCH in $ARCHS
 do
 echo "Extracting $ARCH from $FRAMEWORK_EXECUTABLE_NAME" 
-lipo -extract "$ARCH" "$FRAMEWORK_EXECUTABLE_PATH" -o "$FRAMEWORK_EXECUTABLE_PATH-$ARCH" EXTRACTED_ARCHS+=("$FRAMEWORK_EXECUTABLE_PATH-$ARCH") done
-         
+lipo -extract "$ARCH" "$FRAMEWORK_EXECUTABLE_PATH" -o "$FRAMEWORK_EXECUTABLE_PATH-$ARCH"
+EXTRACTED_ARCHS+=("$FRAMEWORK_EXECUTABLE_PATH-$ARCH") 
+done
+
 echo "Merging extracted architectures: ${ARCHS}"
 lipo -o "$FRAMEWORK_EXECUTABLE_PATH-merged" -create "${EXTRACTED_ARCHS[@]}" 
 rm "${EXTRACTED_ARCHS[@]}"
 echo "Replacing original executable with thinned version"
-merged"
+
 rm "$FRAMEWORK_EXECUTABLE_PATH"
 mv "$FRAMEWORK_EXECUTABLE_PATH-merged" "$FRAMEWORK_EXECUTABLE_PATH"
 # If SDK found in destination path, no need to proceed to next loop.
-break done       
+break 
+done       
 ```
 
 
