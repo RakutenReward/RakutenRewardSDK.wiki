@@ -8,6 +8,7 @@ SDKのダウンロードリンクになります。
 * バージョン 2.3 ([ダウンロード](https://reward.rakuten.co.jp/documentation/sdk/Android/rakutenreward-2.3.jar))
 
 ### iOS
+* バージョン 5.2.3 (XCoee 10 以上) ([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/5.2.3/RakutenRewardSDK.framework.zip))
 * バージョン 5.2.2 (XCode 10 以上) ([ダウンロード](https://reward.rakuten.co.jp/documentation/rewardsdk/sdk/iOS/5.2.2/RakutenRewardSDK.framework.zip))
 * バージョン 5.2.0 (XCode 10 以上) ([ダウンロード](https://reward.rakuten.co.jp/documentation/rewardsdk/sdk/iOS/5.2/RakutenRewardSDK.framework.zip))
 * バージョン 5.1.0 (XCode 10 以上) ([ダウンロード](https://reward.rakuten.co.jp/documentation/sdk/iOS/RakutenRewardSDK_ver5.1.0.zip))
