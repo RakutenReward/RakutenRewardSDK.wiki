@@ -37,5 +37,4 @@ SDKのダウンロードリンクになります。
 * Objective-C (バージョン 3.3.1用) ([ダウンロード](https://reward.rakuten.co.jp/documentation/sample/NewSDK/ios_rewardsdk_app_objc_3_3_1.zip))
 
 ### Unity Plugin
-* Unity Plugin (バージョン 1.1) ([ダウンロード](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/Unity/unity_sample_app_1_1_0.zip))
 * Unity Plugin (バージョン 1.0.6) ([ダウンロード](https://reward.rakuten.co.jp/documentation/sample/NewSDK/unity_sampleapp_1_0_6.zip))
