@@ -147,6 +147,7 @@ BaseNativeActivityはプラグイン（RakutenRewardUnity-release.aar）に含�
 ![Location Off](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Unity/locationoff.png)
 
 RakutenReward のオブジェクトのパラメータの"Manual Location Permission Request"という部分にチェックを入れます。
+(デフォルトではチェックは入っていません)
 入れることで位置情報の取得のAPIを呼ぶことがなくなり、位置情報取得のパーミッションダイアログを出さなくなります。
 
 
