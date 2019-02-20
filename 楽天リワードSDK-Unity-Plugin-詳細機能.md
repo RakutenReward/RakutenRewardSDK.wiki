@@ -140,5 +140,15 @@ BaseNativeActivityはプラグイン（RakutenRewardUnity-release.aar）に含�
 ※BaseNativeActivityのソースコードは下記ページ内のリンクからダウンロード可能です。
 ([ダウンロード](https://reward.rakuten.co.jp/documentation/newsdk-unity-plugin-source.php))
 
+## 位置情報の設定について
+楽天リワードでは広告の最適化のため位置情報の取得を行なっていますが、これを開発者様側の設定でオフにすることが可能です。
+(iOSのみ、 Androidは位置情報の取得はしておりません)
+
+![Location Off](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewaqrdsdk_doc/Unity/locationoff.png)
+
+RakutenReward のオブジェクトのパラメータの"Manual Location Permission Request"という部分にチェックを入れます。
+入れることで位置情報の取得のAPIを呼ぶことがなくなり、位置情報取得のパーミッションダイアログを出さなくなります。
+
+
 
 
