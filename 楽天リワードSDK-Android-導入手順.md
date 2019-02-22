@@ -4,6 +4,7 @@
 楽天リワードSDKは、Android 4.0 以上をサポートしています。
 (2018/09/17) Android 4.x に対するサポートを終了いたします。
 楽天リワードSDKバージョン2.3ではAndroid 4向けアプリの組み込みは可能ですが、ユーザはリワードサービスを利用できません。
+Ad機能に関してましてもユーザは利用できません。
 
 [ダウンロードページリンク](https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)
 
