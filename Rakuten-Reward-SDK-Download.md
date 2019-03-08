@@ -1,0 +1,40 @@
+## Rakuten Reward SDK Download
+This page is Reward SDK download link.
+Please download SDK from here.
+
+### Android
+* Version 4.2.2 ([Download](https://reward.rakuten.co.jp/documentation/rewardsdk/sdk/Android/rakutenreward-4.2.1.aar))
+* Version 4.2 ([Download](https://reward.rakuten.co.jp/documentation/rewardsdk/sdk/Android/rakutenreward-4.2.aar))
+* Version 2.3 ([Download](https://reward.rakuten.co.jp/documentation/sdk/Android/rakutenreward-2.3.jar))
+
+### iOS
+* Version 5.2.3 (XCoee 10) ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/5.2.3/RakutenRewardSDK.framework.zip))
+* Version 5.2.2 (XCode 10) ([Download](https://reward.rakuten.co.jp/documentation/rewardsdk/sdk/iOS/5.2.2/RakutenRewardSDK.framework.zip))
+* Version 5.2.0 (XCode 10) ([Download](https://reward.rakuten.co.jp/documentation/rewardsdk/sdk/iOS/5.2/RakutenRewardSDK.framework.zip))
+* Version 5.1.0 (XCode 10) ([Download](https://reward.rakuten.co.jp/documentation/sdk/iOS/RakutenRewardSDK_ver5.1.0.zip))
+* Version 3.3.1 (XCode 9.3) ([Download](https://reward.rakuten.co.jp/documentation/sdk/iOS/RakutenRewardSDK_ver3.3.1.zip))
+
+### Unity Plugin
+* Version 1.0.7 (XCode 10) ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.0.7/RewardSDK-1.0.7b2.unitypackage))
+* Version 1.0.6 ([Download](https://reward.rakuten.co.jp/documentation/sdk/Unity/RakutenRewardSDKPlugin_1_0_6.zip))
+
+## Rakuten Rewaard SDK Sample Application Source Codes
+
+### Android
+* Android (Version 4.2.1) ([Download](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/Android/android_sample_app_4_2_1.zip))
+* Android (Version 4.2) ([Download](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/Android/android_sample_app_4_2.zip))
+* Android (Version 2.3) ([Download](https://reward.rakuten.co.jp/documentation/sample/NewSDK/android_sample_app.zip))
+
+### iOS
+* Swift (Version 5.2.2) ([Download](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/iOS/ios_sample_app_swift_5_2_2.zip))
+* Swift (Version 5.2.0) ([Download](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/iOS/ios_sample_app_swift_5_2.zip))
+* Swift (Version 5.1.0) ([Download](https://reward.rakuten.co.jp/documentation/sdk/iOS/RakutenRewardSDK_ver5.1.0.zip))
+* Swift (Version 3.3.1) ([Download](https://reward.rakuten.co.jp/documentation/sdk/iOS/RakutenRewardSDK_ver3.3.1.zip))
+
+* Objective-C (Version 5.2.2) ([Download](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/iOS/ios_sample_app_objc_5_2_2.zip))
+* Objective-C (Version 5.2.0) ([Download](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/iOS/ios_sample_app_objc_5_2.zip))
+* Objective-C (Version 5.1.0) ([Download](https://reward.rakuten.co.jp/documentation/sample/NewSDK/ios_rewardsdk_app_objc_5_1_0.zip))
+* Objective-C (Version 3.3.1) ([Download](https://reward.rakuten.co.jp/documentation/sample/NewSDK/ios_rewardsdk_app_objc_3_3_1.zip))
+
+### Unity Plugin
+* Unity Plugin (Version 1.0.6) ([Download](https://reward.rakuten.co.jp/documentation/sample/NewSDK/unity_sampleapp_1_0_6.zip))
