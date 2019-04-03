@@ -38,3 +38,5 @@ SDKのダウンロードリンクになります。
 
 ### Unity Plugin
 * Unity Plugin (バージョン 1.0.6) ([ダウンロード](https://reward.rakuten.co.jp/documentation/sample/NewSDK/unity_sampleapp_1_0_6.zip))
+* Unity Plugin (バージョン 1.0.7) ([ダウンロード]
+(https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Unity/sampleapp/unity_sampleapp_1_0_7.zip)
