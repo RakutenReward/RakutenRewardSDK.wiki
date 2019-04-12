@@ -12,6 +12,7 @@
 * 2018/09/17 Android 4.x のサポートを終了いたします。Unity Plugin バージョン 1.0.6 では
 Android 4への組み込みは可能ですがリワードサービスを利用することができません。
 * 2018/10/05 XCode 10 のサポートをバージョン1.0.7以降で始めました。XCode 10をご利用の場合はバージョン1.0.7をご利用ください。
+* 2019/04/12 XCode 10.2のサポートをバージョン1.0.8以降で始めました。XCode 10.2をご利用の場合はバージョン1.0.7をご利用ください。
 
 ## プラグインをプロジェクトに取り込む
 下記のようにRakutenRewardSDKPlugin.unitypackageをダブルクリックし、ご自身のUnityプロジェクトに取り組んでください。
@@ -23,6 +24,16 @@ Android 4への組み込みは可能ですがリワードサービスを利用�
 下記のように、Assets 内にプラグイン関連ファイルがインポートされたことを確認してください。
 
 ![Import package](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Unity/assets.png)
+
+##　バージョン1.0.8からの変更
+### iOSブリッジコードの変更　
+バージョン1.0.7からのアップグレードをご利用の場合 iOS用のブリッジコード.mm は .m に変更になります。
+.mm は削除していただきますようお願いします。　
+
+### RakutenRewardXcodeBuild.cs (XCodeのデフォルト設定の追加)
+Unity 2017以上をご利用の場合このコードによりXCode内でのSwift Frameworkの設定を簡略化できます。
+
+※ Unity5.xをご利用の場合は引き続き"Embedded binaries"の設定が必要になります
 
 ## AppCodeの設定
 プラグインを取り込みましたら、下記のように任意のGameObject に RakutenReward.cs をアタッチして
