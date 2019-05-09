@@ -12,6 +12,7 @@
 - [Android 4.xのサポートに関して](#android4)
 - [位置情報の取得について](#locationapi)
 - [SDKの解除およびミッション停止について](#sdkstop)
+- [組込みによって、アプリサイズに影響がありますか？アプリに追加で必要な容量はどれくらいですか？](#Size)
 
 
 ***
@@ -65,5 +66,8 @@ Unity は[詳細機能(Unity)](https://github.com/RakutenReward/RakutenRewardSDK
 <h3 id="sdkstop">SDKの解除およびミッション停止について</h3>
 御社サービス都合等で、SDKのご利用を終了ないしはミッションを停止したい場合につきましては、大変お手数ではございますが<b><u>遅くとも15営業日前までに</u></b>必ずご連絡ください。
 詳しくは<a href="https://rak.box.com/s/g9u7om385f4n65olmnkhwwpiiqubakdf">ご利用規約</a>および<a href="https://rak.box.com/s/4u3m32csde8tburl1gd8rjphx6astggd">詳細なフロー</a>をご確認ください。
+
+<h3 id="Size">組込みによって、アプリサイズに影響がありますか？アプリに追加で必要な容量はどれくらいですか？</h3>
+楽天スーパーポイント SDKは、アプリに大きなサイズの追加を必要としません。開発時に関連ライブラリを含め、iOS SDKは23.3 MB、Android SDKは506 KBを必要としますが、アプリサイズがこのサイズになるわけではありません。ビルド時に楽天スーパーポイント SDKもコンパイル、圧縮されるため、導入先アプリのサイズに大きく影響を及ぼすことはございません。
 
 お問い合わせ先：**各営業担当**　または　<a href="https://reward.faq.rakuten.ne.jp/app/ask/">**弊社お問い合わせ窓口**</a>まで
