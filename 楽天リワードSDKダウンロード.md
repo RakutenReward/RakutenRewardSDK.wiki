@@ -8,7 +8,7 @@ SDKのダウンロードリンクになります。
 * バージョン 2.3 ([ダウンロード](https://reward.rakuten.co.jp/documentation/sdk/Android/rakutenreward-2.3.jar))
 
 ### iOS
-* バージョン 6.0.0 (XCoee 10.2 以上) ([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/6.0.0/RakutenRewardSDK.framework.zip))
+* バージョン 6.0.0 (XCoee 10.2 以上)([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/6.0.0/RakutenRewardSDK.framework.zip))
 * バージョン 5.2.3 (XCoee 10 以上) ([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/5.2.3/RakutenRewardSDK.framework.zip))
 * バージョン 5.2.2 (XCode 10 以上) ([ダウンロード](https://reward.rakuten.co.jp/documentation/rewardsdk/sdk/iOS/5.2.2/RakutenRewardSDK.framework.zip))
 * バージョン 5.2.0 (XCode 10 以上) ([ダウンロード](https://reward.rakuten.co.jp/documentation/rewardsdk/sdk/iOS/5.2/RakutenRewardSDK.framework.zip))
@@ -34,8 +34,7 @@ SDKのダウンロードリンクになります。
 * Swift (バージョン 5.1.0用) ([ダウンロード](https://reward.rakuten.co.jp/documentation/sdk/iOS/RakutenRewardSDK_ver5.1.0.zip))
 * Swift (バージョン 3.3.1用) ([ダウンロード](https://reward.rakuten.co.jp/documentation/sdk/iOS/RakutenRewardSDK_ver3.3.1.zip))
 
-* Objective-C (バージョン 6.0.0用) ([ダウンロード]
-(https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/6.0.0/reward-sdk-sample-objc-6.0.0.RELEASE.zip)
+* Objective-C (バージョン 6.0.0用) [ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/6.0.0/reward-sdk-sample-objc-6.0.0.RELEASE.zip)
 * Objective-C (バージョン 5.2.2用) ([ダウンロード](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/iOS/ios_sample_app_objc_5_2_2.zip))
 * Objective-C (バージョン 5.2.0用) ([ダウンロード](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/iOS/ios_sample_app_objc_5_2.zip))
 * Objective-C (バージョン 5.1.0用) ([ダウンロード](https://reward.rakuten.co.jp/documentation/sample/NewSDK/ios_rewardsdk_app_objc_5_1_0.zip))
