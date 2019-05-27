@@ -3,7 +3,7 @@ SDKのダウンロードリンクになります。
 こちらからSDKをダウンロードしてください。
 
 ### Android
-* バージョン 4.2.2 ([ダウンロード](https://reward.rakuten.co.jp/documentation/rewardsdk/sdk/Android/rakutenreward-4.2.1.aar))
+* バージョン 4.2.1 ([ダウンロード](https://reward.rakuten.co.jp/documentation/rewardsdk/sdk/Android/rakutenreward-4.2.1.aar))
 * バージョン 4.2 ([ダウンロード](https://reward.rakuten.co.jp/documentation/rewardsdk/sdk/Android/rakutenreward-4.2.aar))
 * バージョン 2.3 ([ダウンロード](https://reward.rakuten.co.jp/documentation/sdk/Android/rakutenreward-2.3.jar))
 
