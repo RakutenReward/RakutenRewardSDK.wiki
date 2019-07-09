@@ -20,7 +20,7 @@ Please download SDK from here.
 * Version 1.0.7 (XCode 10) ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.0.7/RewardSDK-1.0.7b2.unitypackage))
 * Version 1.0.6 ([Download](https://reward.rakuten.co.jp/documentation/sdk/Unity/RakutenRewardSDKPlugin_1_0_6.zip))
 
-## Rakuten Rewaard SDK Sample Application Source Codes
+## Rakuten Reward SDK Sample Application Source Codes
 
 ### Android
 * Android (Version 4.2.1) ([Download](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/Android/android_sample_app_4_2_1.zip))
