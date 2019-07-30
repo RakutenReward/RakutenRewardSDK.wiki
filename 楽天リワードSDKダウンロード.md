@@ -9,6 +9,7 @@ SDKのダウンロードリンクになります。
 * バージョン 2.3 ([ダウンロード](https://reward.rakuten.co.jp/documentation/sdk/Android/rakutenreward-2.3.jar))
 
 ### iOS
+* バージョン 6.0.2 (XCoee 10.2 以上)([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/6.0.2/RakutenRewardSDK.framework.zip))
 * バージョン 6.0.1 (XCoee 10.2 以上)([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/6.0.1/RakutenRewardSDK.framework.zip))
 * バージョン 6.0.0 (XCoee 10.2 以上)([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/6.0.0/RakutenRewardSDK.framework.zip))
 * バージョン 5.2.3 (XCoee 10 以上) ([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/5.2.3/RakutenRewardSDK.framework.zip))
