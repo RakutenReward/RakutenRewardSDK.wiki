@@ -62,6 +62,7 @@ SSL/TSLのサポートバージョンによるセキュリティリスクのた�
 (<a href="https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK-Android-%E6%A9%9F%E8%83%BD%E8%A9%B3%E7%B4%B0">詳細機能(Android)</a>),
 Unity は[詳細機能(Unity)](https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK-Unity-Plugin-%E8%A9%B3%E7%B4%B0%E6%A9%9F%E8%83%BD)
 をご覧ください。
+(iOS バージョン6.0.2 以降では自動的に取得する機能を廃止いたしました。広告機能でご利用の場合、アプリ側で取得し別途提供のAPIで送信していただく必要があります)
 
 <h3 id="sdkstop">SDKの解除およびミッション停止について</h3>
 御社サービス都合等で、SDKのご利用を終了ないしはミッションを停止したい場合につきましては、大変お手数ではございますが<b><u>遅くとも15営業日前までに</u></b>必ずご連絡ください。
