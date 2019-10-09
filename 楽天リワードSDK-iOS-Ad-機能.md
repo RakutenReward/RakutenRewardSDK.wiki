@@ -5,7 +5,7 @@
 ## 導入手順
 1. アプリケーションを開発者ポータルに登録する([開発者ポータル](https://developer.reward.gl.rakuten.co.jp/main))  
 2. SDKをダウンロードページよりダウンロードする([SDKダウンロード](https://github.com/RakutenReward/RakutenRewardSDK/wiki/Rakuten-Reward-SDK-Download))
-3. 開発者ポータルよりミッションを登録する(アプリごとにキーを取得する)
+3. 開発者ポータルよりアプリを登録する(アプリごとにキーを取得する)
 4. SDKをプロジェクトにインポートする
 5. SDKを初期化する(初期化処理を行う)
 6. Adのレイアウトをアプリに追加する
