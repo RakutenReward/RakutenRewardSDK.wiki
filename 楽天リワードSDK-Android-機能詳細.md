@@ -168,7 +168,6 @@ public void onSDKStateChanged(Status status) {
 }
 ```
 
-
 # その他の機能について
 ## 楽天会員のサインページの表示をコードから行う
 ```
@@ -180,3 +179,5 @@ RakutenReward.getInstance().openSignin();
 RewardConfiguration.getInstance().setLocation(false);
 ```
 このAPIはリワードSDKの初期化の前に呼び出す必要があります。
+
+※ SDK バージョン 4.3 以降では位置情報の取得はありません。(デフォルトで取得いたしません)
