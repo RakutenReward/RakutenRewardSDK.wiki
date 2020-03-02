@@ -257,8 +257,7 @@ RakutenReward.sharedInstance.startSession(appCode: "YOUR_APPLICATION_KEY")
     @available(iOS 11,*) @objc public func claim() {}
 }
  
-@objc final public class RakutenReward : NSObject {
- 
+@objc final public class RakutenReward : NSObject { 
 @available(iOS 11, *)@objc public func logAction(actionCode: String)
 @available(iOS 11, *) @objc public func openPortal()
 @available(iOS 11, *) @objc public func openSignin()
@@ -267,5 +266,4 @@ RakutenReward.sharedInstance.startSession(appCode: "YOUR_APPLICATION_KEY")
 @available(iOS 11,*) @objc public func doSignOut(delegate:)
 @available(iOS 11, *) @objc public func cancelSignOut()
 }
-```　
-
+```
