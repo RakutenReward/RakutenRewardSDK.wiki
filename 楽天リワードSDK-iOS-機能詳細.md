@@ -248,6 +248,7 @@ RakutenReward.sharedInstance.startSession(appCode: "YOUR_APPLICATION_KEY")
 ## バージョン7以降のAPIについて
 バージョン7以降のSDKでは、リワード機能のサポートをOS11以降に限定しております。  
 それに伴い、いくつかのAPIの呼び出しを11以降に限定しております。
+
 ```
 @available(iOS 11, *) public class RewardPortalButton : UIView {}
 @available(iOS 11, *) public class RewardPortalBarButtonItem : UIBarButtonItem {}
