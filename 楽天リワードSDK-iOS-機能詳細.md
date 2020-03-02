@@ -244,3 +244,27 @@ RakutenReward.sharedInstance.startSession(appCode: "YOUR_APPLICATION_KEY")
 ```
 
 これらのAPIはリワードSDKの初期化の前に呼び出す必要があります。
+
+## バージョン7以降のAPIについて
+バージョン7以降のSDKでは、リワード機能のサポートをOS11以降に限定しております。  
+それに伴い、いくつかのAPIの呼び出しを11以降に限定しております。
+```
+@available(iOS 11, *) public class RewardPortalButton : UIView {}
+@available(iOS 11, *) public class RewardPortalBarButtonItem : UIBarButtonItem {}
+ 
+@objc public class MissionAchievementData: NSObject {
+    @available(iOS 11,*) @objc public func claim() {}
+}
+ 
+@objc final public class RakutenReward : NSObject {
+ 
+@available(iOS 11, *)@objc public func logAction(actionCode: String)
+@available(iOS 11, *) @objc public func openPortal()
+@available(iOS 11, *) @objc public func openSignin()
+@available(iOS 11, *) @objc public func doSignIn(username: String, password: String, delegate: RakutenRewardSDK.RakutenRewardSessionDelegate?)
+@available(iOS 11,*) @objc public func cancelSignIn()
+@available(iOS 11,*) @objc public func doSignOut(delegate:)
+@available(iOS 11, *) @objc public func cancelSignOut()
+}
+```　
+
