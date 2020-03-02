@@ -356,7 +356,8 @@ self.bannerAdView.keyword = @"カバン";
 ※設定をしてもサーチクーポンが必ず表示されることはありません。
 
 ## インタースティシャルタイプの広告を提供する
-インタースティシャル広告を実装する手順は以下になります (インタースティシャル広告は縦表示のみをサポートします。横表示の場合は表示されません。また 縦表示から横表示に変えた場合は自動的に閉じます)。
+インタースティシャル広告を実装する手順は以下になります (インタースティシャル広告は縦表示のみをサポートします。横表示の場合は表示されません。また 縦表示から横表示に変えた場合は自動的に閉じます)。  
+※バージョン7以降ではiPhoneの場合強制的に縦表示になります
 
 1. RakutenADInterstitialのインスタンスをViewController上で作成する
 2. locationidを設定する
@@ -367,7 +368,7 @@ self.bannerAdView.keyword = @"カバン";
 #### RakutenADInterstitialのインスタンスをViewController上で作成する
 ##### Swift
 ```
-var interstitial = RakutenADInterstitial().instantiate()
+var interstitial = RakutenADInterstitial.instantiate()
 ```
 
 ##### Objective-C
