@@ -13,11 +13,11 @@ Please download SDK from here.
 * Version 2.3 ([Download](https://reward.rakuten.co.jp/documentation/sdk/Android/rakutenreward-2.3.jar))
 
 ### iOS
-* バージョン 7.0.0 (XCoee 11 以上)([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/7.0.0/RakutenRewardSDK-7.0.0-b2-Release-XC11C505.zip)) ([Download XCFramework](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/7.0.0/RakutenRewardSDK-7.0.0-2.xcframework.zip))
-* Version 6.0.4 (XCoee 11 above)([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/6.0.4/RakutenRewardSDK-6.0.4-b31-Release-XC11B53.zip))
-* Version 6.0.3 (XCoee 11 above)([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/6.0.3/RakutenRewardSDK-6.0.3-b4.zip))
-* Version 6.0.2 (XCoee 10.2 above)([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/6.0.2/RakutenRewardSDK_6.0.2_b6.zip))
-* Version 6.0.1 (XCoee 10.2 above)([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/6.0.1/RakutenRewardSDK.framework.zip))
+* バージョン 7.0.0 (XCode 11 以上)([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/7.0.0/RakutenRewardSDK-7.0.0-b2-Release-XC11C505.zip)) ([Download XCFramework](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/7.0.0/RakutenRewardSDK-7.0.0-2.xcframework.zip))
+* Version 6.0.4 (XCode 11 above)([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/6.0.4/RakutenRewardSDK-6.0.4-b31-Release-XC11B53.zip))
+* Version 6.0.3 (XCode 11 above)([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/6.0.3/RakutenRewardSDK-6.0.3-b4.zip))
+* Version 6.0.2 (XCode 10.2 above)([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/6.0.2/RakutenRewardSDK_6.0.2_b6.zip))
+* Version 6.0.1 (XCode 10.2 above)([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/6.0.1/RakutenRewardSDK.framework.zip))
 * Version 6.0.0 (XCode 10.2) ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/6.0.0/RakutenRewardSDK.framework.zip))
 * Version 5.2.4 (XCode 10) ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/5.2.4/RakutenRewardSDK-5.2.4-b31-Release-XC10B61.zip))
 * Version 5.2.3 (XCode 10) ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/5.2.3/RakutenRewardSDK.framework.zip))
