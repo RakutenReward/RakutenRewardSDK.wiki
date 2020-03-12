@@ -50,4 +50,6 @@ Please download SDK from here.
 * Objective-C (Version 3.3.1) ([Download](https://reward.rakuten.co.jp/documentation/sample/NewSDK/ios_rewardsdk_app_objc_3_3_1.zip))
 
 ### Unity Plugin
+* Unity Plugin (Version 1.0.10) (XCode 11) ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.0.10/RewardSDK-Unity-1.0.10.unitypackage))
+* Unity Plugin (Version 1.0.9) (XCode 11) ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.0.9/RewardSDK-1.0.9.unitypackage))
 * Unity Plugin (Version 1.0.6) ([Download](https://reward.rakuten.co.jp/documentation/sample/NewSDK/unity_sampleapp_1_0_6.zip))
