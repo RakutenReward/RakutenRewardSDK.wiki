@@ -60,7 +60,7 @@ SSL/TSLのサポートバージョンによるセキュリティリスクのた�
 <h3 id="locationapi">位置情報の取得について</h3>
 リワードSDKでは広告の最適化のため位置情報の取得を行なっていますが、ユーザ様のみならず開発社様側で位置情報のパーミッションやAPIを呼び出したくない場合、オフにすることができます。詳しくは iOSは(<a href="https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK-iOS-%E6%A9%9F%E8%83%BD%E8%A9%B3%E7%B4%B0">詳細機能(iOS)</a>)の(位置情報の設定について), Android は
 (<a href="https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK-Android-%E6%A9%9F%E8%83%BD%E8%A9%B3%E7%B4%B0">詳細機能(Android)</a>),
-Unity は[詳細機能(Unity)](https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK-Unity-Plugin-%E8%A9%B3%E7%B4%B0%E6%A9%9F%E8%83%BD)
+Unity は(<a href="https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK-Unity-Plugin-%E8%A9%B3%E7%B4%B0%E6%A9%9F%E8%83%BD">詳細機能(Unity)</a>)
 をご覧ください。
 (iOS バージョン6.0.2 Android バージョン4.3.0　以降では自動的に取得する機能を廃止いたしました。広告機能でご利用の場合、アプリ側で取得し別途提供のAPIで送信していただく必要があります)
 
