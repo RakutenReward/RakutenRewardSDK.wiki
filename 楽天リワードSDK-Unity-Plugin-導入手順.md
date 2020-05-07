@@ -213,7 +213,15 @@ Google Play Service SDK をご使用でない場合、上記に加えて�
 ### AndroidのアプリをUnityのみでビルドしたい
 Android 向けの設定として一度 Android Studio のプロジェクトとしてエクスポートする方法を説明いたしましたが
 以下の方法などでエクスポートすることなくビルドすることが可能です。
+(Unityでビルドする場合、Androidの依存関係のappcompatを正しくインポートできません。 それを解消するために以下のような解決方法が
+必要になります)
 
 * Unity gradle の設定をオーバライドする
-* [Play Services Resolver for Unity](https://github.com/googlesamples/unity-jar-resolver)を使って
+* [External Dependency Manager for Unity](https://github.com/googlesamples/unity-jar-resolver)を使って
 Googleのライブラリの依存を解消する
+
+※ こちらにExternal Dependency Manager for Unity を使った方法の手順を記載しておりますのでご参照ください。
+(Unity 2018での例)
+[Unity Plugin Unity External Dependency Managerを使った Google ライブラリの依存関係解消について](https://github.com/RakutenReward/RakutenRewardSDK/wiki/Unity-Plugin---Unity-External-Dependency-Manager%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F-Google-%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%81%AE%E4%BE%9D%E5%AD%98%E9%96%A2%E4%BF%82%E8%A7%A3%E6%B6%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+
+
