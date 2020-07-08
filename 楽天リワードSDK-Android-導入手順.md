@@ -11,6 +11,8 @@ Ad機能に関してましてもユーザは利用できません。
 ※バージョン4.2よりMavenをサポート致しました。gradleをご利用の方はSDKをAndroidのプロジェクトにインポートする(gradle) 
 をご利用ください。
 
+※バージョン4.4よりAndroidManifest.xmlのパーミッションの設定、および Activityの設定, proguardの設定は不要になりました。
+
 ***
 
 ## SDKをAndroidのプロジェクトにインポートする
@@ -112,6 +114,20 @@ Google Play Service SDKをご利用でない場合は以下の記述が必要に
 ```
 
 ***
+
+#### 楽天リワードSDKバージョン4.4以上をご利用の方へ
+### AndroidManifest.xmlの以下の設定は不用になります。
+```
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+<activity android:name="jp.co.rakuten.reward.rewardsdk.api.activity.RakutenRewardSDKActivity"/>
+<activity android:name="jp.co.rakuten.reward.rewardsdk.api.activity.RakutenRewardBrowserActivity"/>
+```
+
+### Proguardの設定
+proguard の設定はSDKのなかに組み込まれていますので、アプリ側で追加の設定は不要です。
+
 
 ## リワードSDKの使用方法(SDKの初期化)
 リワード機能の使用方法(SDKの初期化の方法)は2通りあります。
