@@ -12,7 +12,7 @@ Android 10への以降に伴いリワードSDKにおきましてもAndroid 10用
 `
 implementation 'androidx.appcompat:appcompat:1.0.0'
 `
-必須ではないが入れると広告の最適化などに有効です
+必須ではないが入れると広告の最適化などに有効です  
 `
 implementation 'com.google.android.gms:play-services-ads-identifier:17.0.0'
 `
