@@ -20,8 +20,19 @@ implementation 'com.google.android.gms:play-services-ads-identifier:17.0.0'
 `
 
 
-## UnityよりAndroid Studio用のプロジェクトへエクスポートして build.gradle に依存関係を
+## UnityよりAndroid Studio用のプロジェクトへエクスポートして build.gradle に依存関係を解消する　
+こちらの方法ではビルドの設定時に "Export Project" にチェックを入れていただくことで、
+Android Studio のプロジェクトに一度 エクスポートしておいてその後
+そのアプリのbuild.gradle に 依存関係を入れていただくことでビルドが可能になります。
 
+### build.gradle
+```
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.aar', '*.jar'])
+    implementation 'androidx.appcompat:appcompat:1.0.0'
+    implementation 'com.google.android.gms:play-services-ads-identifier:17.0.0'
+}
+```
 
 ## gradle template を利用して依存関係を解消し、UnityでのAndroidのアプリケーション(.apk)を作成する　
 こちらの方法では一度、Android Studioのプロジェクトにエクスポートしていただく必要はありません。
