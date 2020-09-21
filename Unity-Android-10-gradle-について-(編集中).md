@@ -36,8 +36,11 @@ Unity での gradle のテンプレートを修正する方法はいくつかご
 ない場合は、以下の方法で追加することができます。
 "Edit"-> "Project Settings ..." -> Player "Android タブ" -> "Custom Main Gradle Template"
 にチェックを入れると
+
+
 こちらのファイルが生成されます。(Assets/Plugins/Android/mainTemplate.gradle)
 ファイルの上部にある dependenciesという項目があるので、ここに追加のライブラリを記載します。
+
 `
 dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
@@ -47,6 +50,7 @@ dependencies {
 
 **DEPS**}
 `
+
 これで準備は完了です。Buildで直接apkを作成すると自動的に上記のライブラリがインポートされます。　
 
 これ以外にも gradle の設定を変更する方法はございますので、詳細をご確認いただき、各開発者様の環境にあったものを
