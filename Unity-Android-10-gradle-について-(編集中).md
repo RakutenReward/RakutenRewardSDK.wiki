@@ -41,7 +41,7 @@ Unity での gradle のテンプレートを修正する方法はいくつかご
 こちらのファイルが生成されます。(Assets/Plugins/Android/mainTemplate.gradle)
 ファイルの上部にある dependenciesという項目があるので、ここに追加のライブラリを記載します。
 
-`
+```
 dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 	
@@ -49,7 +49,7 @@ dependencies {
     implementation 'com.google.android.gms:play-services-ads-identifier:17.0.0'
 
 **DEPS**}
-`
+```
 
 これで準備は完了です。Buildで直接apkを作成すると自動的に上記のライブラリがインポートされます。　
 
