@@ -48,4 +48,4 @@ AppTransparencyFramework を 追加する ただし、Embed にはしない
 
 Build Phases > Link Binary with Libraries > AppTransparencyFramework : Optional
 
-という具合に　Framework 設定を Optional に指定
+Framework 設定を Optional に指定
