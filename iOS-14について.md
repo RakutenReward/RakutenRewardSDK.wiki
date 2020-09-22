@@ -35,3 +35,17 @@ iOS14向けにIDFAを取得できるようにするためには、8.0.0以上に
 
 アプリケーションよりリワードSDKが先行することはありません。
 アプリケーションiOS13, リワードSDK iOS14 という組み合わせでは、コンパイルエラーが発生します。
+
+# iOS 14 で IDFAの取得をサポートする
+SDKバージョン8.0.0以上で、IDFAを取得する場合、Apple提供の App Transparency Framework を入れていただくとともに、
+Info.plist にキーバリューを追加していただく必要がございます。　
+
+## 手順
+App Transparency Frameworkの追加
+General > Frameworks, Libraries, Embeded Content 
+
+AppTransparencyFramework を 追加する ただし、Embed にはしない
+
+Build Phases > Link Binary with Libraries > AppTransparencyFramework : Optional
+
+という具合に　Framework 設定を Optional に指定
