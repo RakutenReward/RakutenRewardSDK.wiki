@@ -29,7 +29,7 @@ iOS14向けにIDFAを取得できるようにするためには、8.0.0以上に
 | iOS 14   | iOS 13        | iOS 13 | ○ |
 | iOS 14   | iOS 13        | iOS 14 | x (SDKのアップデートが必要) |
 | iOS 14   | iOS 14        | iOS 13 | ○ |
-| iOS 14   | iOS 14        | iOS 13 | ○ |
+| iOS 14   | iOS 14        | iOS 14 | ○ |
 
 ※ リワードSDKがiOS14の場合というのはSDKを8.0.0以上にした場合になります
 
