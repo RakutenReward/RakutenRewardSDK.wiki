@@ -41,7 +41,7 @@ SDKバージョン8.0.0以上で、IDFAを取得する場合、Apple提供の Ap
 Info.plist にキーバリューを追加していただく必要がございます。　
 
 ## 手順
-App Transparency Frameworkの追加
+### App Transparency Frameworkの追加
 General > Frameworks, Libraries, Embeded Content 
 
 AppTransparencyFramework を 追加する ただし、Embed にはしない
@@ -49,3 +49,6 @@ AppTransparencyFramework を 追加する ただし、Embed にはしない
 Build Phases > Link Binary with Libraries > AppTransparencyFramework : Optional
 
 Framework 設定を Optional に指定
+
+### Info.plist に　NSUserTrackingUsageDescription という項目を追加
+値として記載する内容はIDFAを取得するための説明になります。(内容はアプリ側でご検討をお願いいたします)
