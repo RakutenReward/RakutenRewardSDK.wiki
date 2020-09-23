@@ -1,5 +1,9 @@
 # スタートガイド
 
+## iOS14(XCode 12)について
+[こちら](https://github.com/RakutenReward/RakutenRewardSDK/wiki/iOS-14%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+
+
 ## 動作環境について
 楽天リワードSDKは、iOS 8 およびXCode 9.0 以上をサポートしています。
 SDKはSwiftのFrameworkとして実装されています。Swiftのバージョンによる問題や
