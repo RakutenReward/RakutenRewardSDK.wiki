@@ -33,6 +33,7 @@ SDKのダウンロードリンクになります。
 * バージョン 3.3.1 (XCode 9.3 以上) ([ダウンロード](https://reward.rakuten.co.jp/documentation/sdk/iOS/RakutenRewardSDK_ver3.3.1.zip))
 
 ### Unity Plugin
+* バージョン 1.1.0 (Android X, XCode 11対応) ([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.1.0/RewardSDK-Unity-1.1.0.unitypackage))
 * バージョン 1.0.10 (XCode 11対応) ([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.0.10/RewardSDK-Unity-1.0.10.unitypackage))
 * バージョン 1.0.9 (XCode 11対応) ([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.0.9/RewardSDK-1.0.9.unitypackage))
 * バージョン 1.0.7 (XCode 10対応) ([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.0.7/RewardSDK-1.0.7b2.unitypackage))
