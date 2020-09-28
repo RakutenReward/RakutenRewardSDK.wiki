@@ -17,6 +17,13 @@ Android 4への組み込みは可能ですがリワードサービスを利用�
 * 2020/03/12 XCode 11以降のみのサポートになります。1.0.9以降は XCode 11をご利用ください
 1.0.9ではSDKの組み込みはiOS 8から可能ですが、SDKの機能はiOS 11以上で有効です (iOS 8 - 10のユーザはSDKの機能を利用できません) 1.0.9からWKWebViewを使用しております。
 
+## Unity Plugin とのパッケージバージョンと各OSの対応について
+
+|  Pluginバージョン  |  iOS  | Android |
+| ---- | ---- | ---- |
+| | | |
+
+
 ## プラグインをプロジェクトに取り込む
 下記のようにRakutenRewardSDKPlugin.unitypackageをダブルクリックし、ご自身のUnityプロジェクトに取り組んでください。
 
@@ -185,6 +192,15 @@ appcompat-v7を追加します。
 ```
 dependencies {
 compile fileTree(dir: 'libs', include: ['*.jar']) compile(name: 'RakutenRewardUnity-release', ext:'aar') compile 'com.android.support:appcompat-v7:25.2.0'
+}
+```
+
+Android 10 以降(パーッケージバージョン 1.1.0)はこちらの設定に変わります。
+詳細はこちらです([Unity Android 10 gradle について](https://github.com/RakutenReward/RakutenRewardSDK/wiki/Unity-Android-10-gradle-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6))
+
+```
+dependencies {
+compile fileTree(dir: 'libs', include: ['*.jar']) compile(name: 'RakutenRewardUnity-release', ext:'aar') compile 'androidx.appcompat:appcompat:1.0.0'
 }
 ```
 
