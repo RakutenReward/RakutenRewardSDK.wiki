@@ -17,11 +17,12 @@ Android 4への組み込みは可能ですがリワードサービスを利用�
 * 2020/03/12 XCode 11以降のみのサポートになります。1.0.9以降は XCode 11をご利用ください
 1.0.9ではSDKの組み込みはiOS 8から可能ですが、SDKの機能はiOS 11以上で有効です (iOS 8 - 10のユーザはSDKの機能を利用できません) 1.0.9からWKWebViewを使用しております。
 
-## Unity Plugin とのパッケージバージョンと各OSの対応について
+## Unity Plugin とのパッケージバージョンと各OSのビルドについて
 
 |  Pluginバージョン  |  iOS  | Android |
 | ---- | ---- | ---- |
-| | | |
+| 1.1.0  | iOS XCode 11, iOS 13 | Android X(API 29) |
+| 1.0.10  | iOS XCode 11, iOS 13 | Android 9(API 28) |
 
 
 ## プラグインをプロジェクトに取り込む
