@@ -6,15 +6,15 @@
 楽天リワードSDKバージョン2.3ではAndroid 4向けアプリの組み込みは可能ですが、ユーザはリワードサービスを利用できません。
 Ad機能に関してましてもユーザは利用できません。
 
-## Android 10について
-こちらをご参照ください([Android 10について](https://github.com/RakutenReward/RakutenRewardSDK/wiki/Android-10-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6))
-
 [ダウンロードページリンク](https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)
 
 ※バージョン4.2よりMavenをサポート致しました。gradleをご利用の方はSDKをAndroidのプロジェクトにインポートする(gradle) 
 をご利用ください。
 
 ※バージョン4.4よりAndroidManifest.xmlのパーミッションの設定、および Activityの設定, proguardの設定は不要になりました。
+
+## Android 10について
+こちらをご参照ください([Android 10について](https://github.com/RakutenReward/RakutenRewardSDK/wiki/Android-10-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6))
 
 ***
 
