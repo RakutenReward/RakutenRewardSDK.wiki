@@ -36,19 +36,42 @@ iOS14向けにIDFAを取得できるようにするためには、8.0.0以上に
 アプリケーションよりリワードSDKが先行することはありません。
 アプリケーションiOS13, リワードSDK iOS14 という組み合わせでは、コンパイルエラーが発生します。
 
-# iOS 14 で IDFAの取得をサポートする
-SDKバージョン8.0.0以上で、IDFAを取得する場合、Apple提供の App Transparency Framework を入れていただくとともに、
-Info.plist にキーバリューを追加していただく必要がございます。　
+## SDK 8.0.2 以降で広告IDを送信する方法について
+SDK 8.0.2 以降では iOS14以上のユーザー様に関する広告IDの取得はアプリケーション側にお願いしております。  
 
-## 手順
-### App Transparency Frameworkの追加
-General > Frameworks, Libraries, Embeded Content 
+```
+RakutenReward.sharedInstance.advertisingID = "IDFA"
+```
 
-AppTransparencyFramework を 追加する ただし、Embed にはしない
+## 広告ID(IDFA)の取得方法について
+こちらに例を記載しておきます。詳細についてはAppleのドキュメンテーションなどをご確認ください　
+```
+func updateRewardAdID() {
+        if #available(iOS 14, *) {
+            #if canImport(AppTrackingTransparency) &&  (arch(x86_64) || arch(arm64))
+            if ATTrackingManager.trackingAuthorizationStatus == .authorized {
+                RakutenReward.sharedInstance.advertisingID = ASIdentifierManager().advertisingIdentifier.uuidString
+            }
+            #endif
+        }
+    }
+// requesting permission:
+if #available(iOS 14, *) {
+                    #if canImport(AppTrackingTransparency) &&  (arch(x86_64) || arch(arm64))
+                    alert.addAction(
+                        UIAlertAction(
+                            title: "Permission",
+                            style: UIAlertAction.Style.default,
+                            handler: {_ in
+                        ATTrackingManager
+                            .requestTrackingAuthorization(
+                                completionHandler: { _ in
+                                    updateRewardAdID()
+                                })
+                    }))
+                    #endif
+                }
+```
 
-Build Phases > Link Binary with Libraries > AppTransparencyFramework : Optional
 
-Framework 設定を Optional に指定
 
-### Info.plist に　NSUserTrackingUsageDescription という項目を追加
-値として記載する内容はIDFAを取得するための説明になります。(内容はアプリ側でご検討をお願いいたします)
