@@ -191,14 +191,14 @@ XCodeのプロジェクトにエクスポートした際に、RakutenRewardSDK.f
 
 デフォルトでは、RakutenRewardSDK は含まれておりません。
 
-[XCode12 Default](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Unity/embed1.png)
+![XCode12Default](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Unity/embed1.png)
 
  
 
 Framework folder > Plugins > iOS -> Embed the RakutenRewardSDK.framework
 このようにXCodeの設定からプラグインを Embed に追加します。
  
-![https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Unity/embed2.png](XCode 12 Added)
+![XCode 12 Added](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Unity/embed2.png)
 
 ## Android 向けの設定
 ### 依存関係の設定
