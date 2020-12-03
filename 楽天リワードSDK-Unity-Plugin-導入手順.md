@@ -2,6 +2,7 @@
 
 ## アップデート
 Unity Plugin 1.1.1をご利用の場合 XCode 12 以上になります。
+設定が一部変更となります。()
 
 ## 動作環境について　
 楽天リワードSDK Unity Pluginは Unity 5.x バージョン以上をサポートしています。
@@ -240,5 +241,30 @@ Googleのライブラリの依存を解消する
 ※ こちらにExternal Dependency Manager for Unity を使った方法の手順を記載しておりますのでご参照ください。
 (Unity 2018での例)
 [Unity Plugin Unity External Dependency Managerを使った Google ライブラリの依存関係解消について](https://github.com/RakutenReward/RakutenRewardSDK/wiki/Unity-Plugin---Unity-External-Dependency-Manager%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F-Google-%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%81%AE%E4%BE%9D%E5%AD%98%E9%96%A2%E4%BF%82%E8%A7%A3%E6%B6%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+
+### Unity Plugin 1.1.1, XCode 12で iOSのアプリをビルドする場合
+
+XCodeのプロジェクトにエクスポートした際に、RakutenRewardSDK.frameworkが
+自動的に追加されなくなります。  
+手動での追加が必要です。
+
+デフォルトでは、RakutenRewardSDK は含まれておりません。
+
+[XCode12 Default](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Unity/embed1.png)
+
+ 
+
+Framework folder > Plugins > iOS -> Embed the RakutenRewardSDK.framework
+このようにXCodeの設定からプラグインを Embed に追加します。
+ 
+![https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Unity/embed2.png](XCode 12 Added)
+
+
+
+
+
+
+
+
 
 
