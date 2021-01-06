@@ -422,7 +422,7 @@ interstitial?.delegate = self
 _interstitial.delegate = self;
 ```
 
-#### 広告をロードする
+#### 広告をロードする(自動的に開く)
 ##### Swift
 ```
 interstitial?.loadAd()
@@ -432,6 +432,19 @@ interstitial?.loadAd()
 ```
 [_interstitial loadAd];
 ```
+
+#### 広告をロードする(自動的に開かない)
+オプションとしてこちらも用意してあります。
+##### Swift
+```
+interstitial?.loadAd(true)
+```
+この場合、広告を開くには以下のメソッドを呼びます
+##### Swift
+```
+interstitial?.showAd()
+```
+
 
 ## インタースティシャルタイプその他の機能
 ### RakutenADInterstitialDelegate
