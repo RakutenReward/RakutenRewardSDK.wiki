@@ -4,7 +4,7 @@
 2020/11/05 アップデート
 iOS SDK 8.0.2をリリースいたしました。　
 
-## iOS14(XCode 12)について SDK バージョン8.0.2 
+## iOS14(XCode 12)について SDK バージョン8.0.2 以降
 [こちらをご確認ください](https://github.com/RakutenReward/RakutenRewardSDK/wiki/iOS-14%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 
