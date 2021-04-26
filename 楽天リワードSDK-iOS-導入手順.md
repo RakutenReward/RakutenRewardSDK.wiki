@@ -7,7 +7,7 @@ iOS SDK 8.0.2をリリースいたしました。　
 2021/04/26
 広告について、一部楽天市場広告に関して、ディープリンクの機能に対応いたしました。  
 こちら広告をタップすると、楽天市場のアプリを開く仕様となっております。  
-こちらの機能は任意となっております。詳細はこちらです。
+こちらの機能は任意となっております。詳細は[こちら](https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK-iOS-%E5%BA%83%E5%91%8A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)です。
 
 ## iOS14(XCode 12)について SDK バージョン8.0.2 以降
 [こちらをご確認ください](https://github.com/RakutenReward/RakutenRewardSDK/wiki/iOS-14%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
