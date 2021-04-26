@@ -13,6 +13,8 @@ Ad機能に関してましてもユーザは利用できません。
 
 ※バージョン4.4よりAndroidManifest.xmlのパーミッションの設定、および Activityの設定, proguardの設定は不要になりました。
 
+※バージョン5.2より楽天市場の広告に関して、ディープリンクを採用し、一部の広告に関して楽天市場Androidアプリで開くようになりました
+
 ## Android 10について
 こちらをご参照ください([Android 10について](https://github.com/RakutenReward/RakutenRewardSDK/wiki/Android-10-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6))
 
