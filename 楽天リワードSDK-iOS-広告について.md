@@ -3,7 +3,7 @@
 (広告をタップすると、楽天市場アプリの該当するアイテムページへの遷移を行います)
 こちらをサポートするには、ディープリンク
 
-```xml
+```
 <key>LSApplicationQueriesSchemes</key>
 <array>
    <string>rakuten-ichiba-app</string>
