@@ -1,18 +1,3 @@
-# APIドキュメンテーション
-バージョン5.2.2
-([iOS API Ver 5.2.2](https://reward.rakuten.co.jp/documentation/rewardsdk/apidocs/iOS/5.2.2/doc/index.html))
-
-バージョン5.2
-([iOS API Ver 5.2](https://reward.rakuten.co.jp/documentation/rewardsdk/apidocs/iOS/5.2/doc/index.html))
-
-バージョン5.1
-([iOS API Ver 5.1](https://reward.rakuten.co.jp/documentation/apidocs/iOS/5.0.0/doc/index.html))
-
-バージョン3.2.2
-([iOS API Ver 3.2.2](https://reward.rakuten.co.jp/documentation/apidocs/iOS/3.2.2/doc/index.html))
-
-
-
 # 詳細な機能について
 ## RakutenReward クラス
 アプリから SDK 側の情報を取得する場合、RakutenReward クラスの下記メソッドを使用してください。
@@ -210,6 +195,62 @@ func didSDKStateChange(status: RakutenRewardStatus) {
     case RakutenRewardStatusAppCodeInvalid:
       break; 
   }
+}
+```
+## ミッション達成通知にカスタムのUIを実装する方法
+1. アクションを送信する
+
+
+2. RakutenRewardDelegateの didUpdateUnclaimedAchievement でミッション達成の通知を受け取る
+```
+RakutenRewardDelegate {
+    didUpdateUnclaimedAchievement(_ missionAchievement: MissionAchievementData)
+}
+```
+3. didUpdateUnclaimedAchievement で UI を表示するコードを実装する
+```
+func didUpdateUnclaimedAchievement(missionAchievement: MissionAchievementData) {
+ 
+    // UIの表示/非表示設定を確認します
+    guard RewardConfiguration.isUserSettingUIEnabled else {
+      return
+    }
+ 
+    //  ノーティフィケーションタイプがカスタムであるかどうかを確認 
+    if missionAchievement.isCustom() {
+      // カスタムUIをメインスレッドで表示させる
+    }
+}
+```
+
+ポイントは、missionAchievement オブジェクトの claim メソッドをコールすることでできます
+```
+func didUpdateUnclaimedAchievement(missionAchievement: MissionAchievementData) {
+    // UIのコードは書いておく
+    // この操作は、例えばユーザーがクレイムのためのボタンを押したときなどにご使用ください
+    missionAchievement.claim()
+}
+```
+
+### ミッションが複数ある場合
+actionCode により分類することで複数のミッションで異なるUIを表示させることができます
+```
+func didUpdateUnclaimedAchievement(missionAchievement: MissionAchievementData) {
+ 
+    // UIの表示/非表示設定を確認します
+    guard RewardConfiguration.isUserSettingUIEnabled else {
+      return
+    }
+ 
+ 
+    //  ノーティフィケーションタイプがカスタムであるかどうかを確認
+    if missionAchievement.isCustom() {
+      if missionAchievement.getAction() == "ExampleMission1ActionCode" {
+        // ExampleMission1ActionCodeに対応するUIを表示させる
+      } else {
+        // 違うUIを表示させる
+      }
+    }
 }
 ```
 
