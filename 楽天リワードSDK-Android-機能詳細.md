@@ -168,6 +168,57 @@ public void onSDKStateChanged(Status status) {
 }
 ```
 
+## ミッション達成通知にカスタムのUIを実装する方法
+1. アクションを送信する
+```
+RakutenReward.getInstance().logAction("Example");
+```
+
+2. RakutenRewardListenerの onUnclaimedAchievement でミッション達成の通知を受け取る
+```
+public interface RakutenRewardListener {    
+  void onUnclaimedAchievement(MissionAchievementData achievement);
+}
+```
+3. didUpdateUnclaimedAchievement で UI を表示するコードを実装する
+```
+@Override
+public void onUnclaimedAchievement(MissionAchievementData missionAchievementData) {
+    if (missionAchievementData.isCustom() && RewardConfiguration.getInstance().isUiEnabled()) {  
+        // UIの表示/非表示設定を確認します
+        // ノーティフィケーションタイプがカスタムであるかどうかを確認 
+        // カスタムUIをメインスレッドで表示させる
+    }
+}
+```
+
+ポイントは、missionAchievement オブジェクトの claim メソッドをコールすることでできます
+```
+@Override
+public void onUnclaimedAchievement(MissionAchievementData missionAchievementData) {
+   // UIのコードは書いておく
+   // この操作は、例えばユーザーがクレイムのためのボタンを押したときなどにご使用ください
+   missionAchievementData.claim();
+}
+```
+
+### ミッションが複数ある場合
+actionCode により分類することで複数のミッションで異なるUIを表示させることができます
+```
+@Override
+public void onUnclaimedAchievement(MissionAchievementData missionAchievementData) {
+    if (missionAchievementData.isCustom() && RewardConfiguration.getInstance().isUiEnabled()) {  
+        //  ノーティフィケーションタイプがカスタムであるかどうかを確認
+        // UIの表示/非表示設定を確認します
+        if (missionAchievementData.getAction().equals("ExampleMission1ActionCode")) {
+            // ExampleMission1ActionCodeに対応するUIを表示させる            
+        } else {
+           // 違うUIを表示させる
+        }
+    }      
+}
+```
+
 # その他の機能について
 ## 楽天会員のサインページの表示をコードから行う
 ```
