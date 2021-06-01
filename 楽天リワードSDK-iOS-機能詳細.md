@@ -199,7 +199,9 @@ func didSDKStateChange(status: RakutenRewardStatus) {
 ```
 ## ミッション達成通知にカスタムのUIを実装する方法
 1. アクションを送信する
-
+```
+RakutenReward.sharedInstance.logAction(actionCode: "Example")
+```
 
 2. RakutenRewardDelegateの didUpdateUnclaimedAchievement でミッション達成の通知を受け取る
 ```
