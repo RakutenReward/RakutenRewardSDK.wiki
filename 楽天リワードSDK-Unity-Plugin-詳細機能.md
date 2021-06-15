@@ -12,6 +12,8 @@
 | IsOptedOut | bool | リワード機能のopt-in/out設定を返します |
 | IsUIEnabled | bool | 通知UIの表示/非表示設定を返します |
 | GetVersion | string | SDKのバージョンを返します |
+| SetIDFA | | IDFAを設定する(iOS) |
+| GetIDFA | string | IDFAを取得する(iOS) |
 
 
 ## RakutenRewardStatus
@@ -150,6 +152,7 @@ RakutenReward のオブジェクトのパラメータの"Manual Location Permiss
 (デフォルトではチェックは入っていません)
 入れることで位置情報の取得のAPIを呼ぶことがなくなり、位置情報取得のパーミッションダイアログを出さなくなります。
 
-
-
-
+## 広告IDを設定する(プラグインバージョン1.2.0)
+```
+RakutenReward.GetInstance().SetIDFA("value");
+```
