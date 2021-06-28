@@ -144,6 +144,19 @@ RakutenReward.sharedInstance.logAction(actionCode: "actionCode");
 [[RakutenReward sharedInstance] logActionWithActionCode: @"actionCode"];
 ```
 
+複数のアクションを連続で複数送信したい場合、送信の順序と達成の順番などを制御するために以下のメソッドの
+ご利用をお願いいたします。
+
+#### Swift
+```
+RakutenReward.sharedInstance.logAction(actionCode: "actionCode", isQueueEnabled: true)
+```
+
+#### Objective-C
+```
+[RakutenReward.sharedInstance logActionWithActionCode:@"actionCode" isQueueEnabled:true];
+```
+
 ### 通知UI
 ユーザがアクションを実行してミッションが達成されると、通知 UI が表示されます。 
 SDK は モーダル及びバナーの通知 UI を用意しています。
