@@ -258,9 +258,9 @@ func didUpdateUnclaimedAchievement(missionAchievement: MissionAchievementData) {
 # 広告ポータルの実装
 こちらの機能はSDKバージョン8.3.0以降になります。
 
-<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/iosadportal1.jpg" width="280px">
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/iosadportal1.png" width="280px">
 
-<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/iosadportal2.jpg" width="280px">
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/iosadportal2.png" width="280px">
 
 ## 広告ポータルを開く
 openAdPortal(delegate: AdPortalDelegate)
