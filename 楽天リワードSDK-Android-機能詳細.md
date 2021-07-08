@@ -221,7 +221,7 @@ public void onUnclaimedAchievement(MissionAchievementData missionAchievementData
 # 広告ポータルの実装
 こちらの機能はSDKバージョン5.3.0以降になります。  
 
-![Ad Portal1](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/adportal1.jpg)
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/adportal1.jpg" width="280px">
 
 ![Ad Portal2](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/adportal2.jpg) 
 
