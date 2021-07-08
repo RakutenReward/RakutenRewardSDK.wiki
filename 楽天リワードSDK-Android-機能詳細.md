@@ -218,6 +218,22 @@ public void onUnclaimedAchievement(MissionAchievementData missionAchievementData
     }      
 }
 ```
+# 広告ポータルの実装
+こちらの機能はSDKバージョン5.3.0以降になります。   
+
+広告ポータルを開くには以下のメソッドを使用します。　
+(戻り値は表示に成功したかしないかなります)
+```
+bool success = RakutenReward.getInstance().openAdPortal(context);
+```
+
+広告ポータルを閉じたかどうかを判定するには、リクエストコードを入れていただき、
+Activity が閉じられた時の onActivityResult で判定することが可能です
+```
+bool success = RakutenReward.getInstance().openAdPortal(context, 100);
+```
+
+
 
 # その他の機能について
 ## 楽天会員のサインページの表示をコードから行う
