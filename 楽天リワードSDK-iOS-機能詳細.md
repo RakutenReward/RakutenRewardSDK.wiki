@@ -255,6 +255,81 @@ func didUpdateUnclaimedAchievement(missionAchievement: MissionAchievementData) {
     }
 }
 ```
+# 広告ポータルの実装
+こちらの機能はSDKバージョン8.3.0以降になります。
+
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/iosadportal1.jpg" width="280px">
+
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/iOS/iosadportal2.jpg" width="280px">
+
+## 広告ポータルを開く
+openAdPortal(delegate: AdPortalDelegate)
+### Swift
+```
+RakutenReward.sharedInstance.openAdPortal(delegate: self)
+```
+
+### Objective-C
+```
+[[RakutenReward sharedInstance] openAdPortalWithDelegate:self];
+```
+
+## AdPortalDelegateについて
+広告ポータルのイベントのコールバックを受け取ることができます
+```
+public protocol AdPortalDelegate {
+    optional func didOpenAdPortal()
+    optional func didFailOpenAdPortal(error: OpenAdPortalError)
+    optional func didCloseAdPortal()
+}
+```
+
+## OpenAdPortalError
+didFailOpenAdPortal メソッドでのエラータイプになります。
+```
+public enum OpenAdPortalError : Int  {
+
+      case AppCodeInvalid
+
+      case URLInvalid
+
+}
+```
+| ステータス | 説明 |
+|---|---|
+| AppCodeInvalid | アプリキーが無効です |
+| URLInvalid | URLが無効です |
+
+## 実装例
+### Swift
+```
+extension ViewController: AdPortalDelegate {
+    func didOpenAdPortal() {}
+    func didFailOpenAdPortal(error: OpenAdPortalError) {
+        switch error {
+        case .AppCodeInvalid:
+            break
+        case .URLInvalid:
+            break
+        }
+    }
+     func didCloseAdPortal() {}
+}
+```
+### Objetive-C
+```
+[[RakutenReward sharedInstance] openAdPortalWithDelegate:self];
+- (void)didOpenAdPortal {}
+- (void)didFailOpenAdPortalWithError:(enum OpenAdPortalError)error {
+    switch (error) {
+        case OpenAdPortalErrorURLInvalid:
+            break;
+        case OpenAdPortalErrorAppCodeInvalid:
+            break;
+    }
+}
+- (void)didCloseAdPortal {}
+```
 
 # その他の機能について
 ## 楽天会員のサインインページの表示 をコードから行う
