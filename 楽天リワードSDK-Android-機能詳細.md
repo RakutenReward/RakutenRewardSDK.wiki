@@ -223,7 +223,7 @@ public void onUnclaimedAchievement(MissionAchievementData missionAchievementData
 
 <img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/adportal1.jpg" width="280px">
 
-![Ad Portal2](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/adportal2.jpg) 
+<img src="https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/adportal2.jpg" width="280px">
 
 広告ポータルを開くには以下のメソッドを使用します。　
 (戻り値は表示に成功したかしないかなります)
