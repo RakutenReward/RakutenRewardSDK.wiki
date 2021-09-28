@@ -17,3 +17,11 @@ UIに問題が生じます。
 5. ミニブラウザー(一部広告用)のツールバー アニメーションの問題で透過され下のスクリーンが見える
 
 ![](https://raw.githubusercontent.com/wiki/RakutenReward/RakutenRewardSDK/iOS15/1.png)
+
+![](https://raw.githubusercontent.com/wiki/RakutenReward/RakutenRewardSDK/iOS15/2.png)
+
+![](https://raw.githubusercontent.com/wiki/RakutenReward/RakutenRewardSDK/iOS15/3.png)
+
+![](https://raw.githubusercontent.com/wiki/RakutenReward/RakutenRewardSDK/iOS15/4.png)
+
+![](https://raw.githubusercontent.com/wiki/RakutenReward/RakutenRewardSDK/iOS15/5.png)
