@@ -16,4 +16,4 @@ UIに問題が生じます。
 4. ミニブラウザー(一部広告用)のナビゲーションバー
 5. ミニブラウザー(一部広告用)のツールバー アニメーションの問題で透過され下のスクリーンが見える
 
-![](https://raw.github.com/wiki/RakutenReward/RakutenRewardSDK/iOS15/1.png)
+![](wiki/iOS15/1.png)
