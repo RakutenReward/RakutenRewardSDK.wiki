@@ -16,7 +16,7 @@ Ad機能に関してましてもユーザは利用できません。
 ※バージョン5.2より楽天市場の広告に関して、ディープリンクを採用し、一部の広告に関して楽天市場Androidアプリで開くようになりました
 
 ## Android 12 Advertising IDについて
-こちらをご参照ください(Android 12 Advertising ID について)[https://github.com/RakutenReward/RakutenRewardSDK/wiki/Android-12-Advertising-ID-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6]
+こちらをご参照ください[Android 12 Advertising ID について](https://github.com/RakutenReward/RakutenRewardSDK/wiki/Android-12-Advertising-ID-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 ## Android 10について
 こちらをご参照ください([Android 10について](https://github.com/RakutenReward/RakutenRewardSDK/wiki/Android-10-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6))
