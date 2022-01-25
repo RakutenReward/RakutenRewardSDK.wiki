@@ -51,6 +51,8 @@ dependencies {
 }
 ```
 
+※こちらのライブラリは 'com.google.android.gms:play-services-ads-identifier:xx.x.x' で代用可能です 
+
 10以上のバージョンをサポート、Ad SDKの機能をご利用の場合11以上を推奨いたします。
 
 ## SDKをAndroidのプロジェクトにインポートする(gradle) 
