@@ -1,5 +1,10 @@
 # 楽天リワードSDK Android 更新履歴
 
+## Ver 5.6.0
+### リリース日：2022/03/01
+* Event Ananlytics 機能を追加
+* Android SDK の最小バージョンを21にアップデート
+
 ## Ver 5.5.0
 ### リリース日：2021/11/05
 * Advertising ID に関するパーミッションの追加
