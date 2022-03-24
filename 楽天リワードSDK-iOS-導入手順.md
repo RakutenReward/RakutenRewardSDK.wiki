@@ -88,6 +88,15 @@ pod 'RakutenRewardSDK'
 end
 ```
 
+## Swift Package Manager (SPM) を利用する場合
+以下の依存関係を追加する
+
+```
+dependencies: [
+    .package(url: "https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS-SPM.git", .exact("9.2.0")),
+]
+```
+
 ## Objective-Cでアプリケーションを開発する場合
 Swift の Framework を読み込むために”Build Settings”で Swift のコンパイルに関する設定をする必要が
 あります。
