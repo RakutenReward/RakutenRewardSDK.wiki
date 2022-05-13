@@ -67,27 +67,3 @@ SDKのダウンロードリンクになります。
 * バージョン 1.0.9 (XCode 11対応) ([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.0.9/RewardSDK-1.0.9.unitypackage))
 * バージョン 1.0.7 (XCode 10対応) ([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.0.7/RewardSDK-1.0.7b2.unitypackage))
 * バージョン 1.0.6 ([ダウンロード](https://reward.rakuten.co.jp/documentation/sdk/Unity/RakutenRewardSDKPlugin_1_0_6.zip))
-
-## 楽天リワードSDKサンプルアプリソースコードのダウンロード
-
-### Android
-* Android (バージョン 4.2.1用) ([ダウンロード](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/Android/android_sample_app_4_2_1.zip))
-* Android (バージョン 4.2用) ([ダウンロード](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/Android/android_sample_app_4_2.zip))
-* Android (バージョン 2.3用) ([ダウンロード](https://reward.rakuten.co.jp/documentation/sample/NewSDK/android_sample_app.zip))
-
-### iOS
-* Swift (バージョン 6.0.0用) ([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/6.0.0/reward-sdk-sample-swift-6.0.0.RELEASE.zip))
-* Swift (バージョン 5.2.2用) ([ダウンロード](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/iOS/ios_sample_app_swift_5_2_2.zip))
-* Swift (バージョン 5.2.0用) ([ダウンロード](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/iOS/ios_sample_app_swift_5_2.zip))
-* Swift (バージョン 5.1.0用) ([ダウンロード](https://reward.rakuten.co.jp/documentation/sdk/iOS/RakutenRewardSDK_ver5.1.0.zip))
-* Swift (バージョン 3.3.1用) ([ダウンロード](https://reward.rakuten.co.jp/documentation/sdk/iOS/RakutenRewardSDK_ver3.3.1.zip))
-
-* Objective-C (バージョン 6.0.0用)([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/6.0.0/reward-sdk-sample-objc-6.0.0.RELEASE.zip))
-* Objective-C (バージョン 5.2.2用) ([ダウンロード](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/iOS/ios_sample_app_objc_5_2_2.zip))
-* Objective-C (バージョン 5.2.0用) ([ダウンロード](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/iOS/ios_sample_app_objc_5_2.zip))
-* Objective-C (バージョン 5.1.0用) ([ダウンロード](https://reward.rakuten.co.jp/documentation/sample/NewSDK/ios_rewardsdk_app_objc_5_1_0.zip))
-* Objective-C (バージョン 3.3.1用) ([ダウンロード](https://reward.rakuten.co.jp/documentation/sample/NewSDK/ios_rewardsdk_app_objc_3_3_1.zip))
-
-### Unity Plugin
-* Unity Plugin (バージョン 1.0.6) ([ダウンロード](https://reward.rakuten.co.jp/documentation/sample/NewSDK/unity_sampleapp_1_0_6.zip))
-* Unity Plugin (バージョン 1.0.7) ([ダウンロード](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Unity/sampleapp/unity_sampleapp_1_0_7.zip))
