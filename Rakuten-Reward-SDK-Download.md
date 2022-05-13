@@ -58,26 +58,3 @@ Please download SDK from here.
 * Version 1.0.8 (XCode 10.2) ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.0.8/RewardSDK-1.0.8.unitypackage))
 * Version 1.0.7 (XCode 10) ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.0.7/RewardSDK-1.0.7b2.unitypackage))
 * Version 1.0.6 ([Download](https://reward.rakuten.co.jp/documentation/sdk/Unity/RakutenRewardSDKPlugin_1_0_6.zip))
-
-## Rakuten Reward SDK Sample Application Source Codes
-
-### Android
-* Android (Version 4.2.1) ([Download](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/Android/android_sample_app_4_2_1.zip))
-* Android (Version 4.2) ([Download](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/Android/android_sample_app_4_2.zip))
-* Android (Version 2.3) ([Download](https://reward.rakuten.co.jp/documentation/sample/NewSDK/android_sample_app.zip))
-
-### iOS
-* Swift (Version 5.2.2) ([Download](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/iOS/ios_sample_app_swift_5_2_2.zip))
-* Swift (Version 5.2.0) ([Download](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/iOS/ios_sample_app_swift_5_2.zip))
-* Swift (Version 5.1.0) ([Download](https://reward.rakuten.co.jp/documentation/sdk/iOS/RakutenRewardSDK_ver5.1.0.zip))
-* Swift (Version 3.3.1) ([Download](https://reward.rakuten.co.jp/documentation/sdk/iOS/RakutenRewardSDK_ver3.3.1.zip))
-
-* Objective-C (Version 5.2.2) ([Download](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/iOS/ios_sample_app_objc_5_2_2.zip))
-* Objective-C (Version 5.2.0) ([Download](https://reward.rakuten.co.jp/documentation/rewardsdk/samples/iOS/ios_sample_app_objc_5_2.zip))
-* Objective-C (Version 5.1.0) ([Download](https://reward.rakuten.co.jp/documentation/sample/NewSDK/ios_rewardsdk_app_objc_5_1_0.zip))
-* Objective-C (Version 3.3.1) ([Download](https://reward.rakuten.co.jp/documentation/sample/NewSDK/ios_rewardsdk_app_objc_3_3_1.zip))
-
-### Unity Plugin
-* Unity Plugin (Version 1.0.10) (XCode 11) ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.0.10/RewardSDK-Unity-1.0.10.unitypackage))
-* Unity Plugin (Version 1.0.9) (XCode 11) ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.0.9/RewardSDK-1.0.9.unitypackage))
-* Unity Plugin (Version 1.0.6) ([Download](https://reward.rakuten.co.jp/documentation/sample/NewSDK/unity_sampleapp_1_0_6.zip))
