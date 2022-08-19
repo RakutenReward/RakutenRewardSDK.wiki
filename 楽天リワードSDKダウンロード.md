@@ -3,6 +3,7 @@ SDKのダウンロードリンクになります。
 こちらからSDKをダウンロードしてください。
 
 ### Android
+* バージョン 5.7.1 ([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Android/raw/master/jp/co/rakuten/reward/rewardsdk/rewardsdk/5.7.1/rewardsdk-5.7.1.aar))
 * バージョン 5.7.0 ([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Android/raw/master/jp/co/rakuten/reward/rewardsdk/rewardsdk/5.7.0/rewardsdk-5.7.0.aar))
 * バージョン 5.6.0 ([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Android/raw/master/jp/co/rakuten/reward/rewardsdk/rewardsdk/5.6.0/rewardsdk-5.6.0.aar))
 * バージョン 5.5.0 ([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Android/raw/master/jp/co/rakuten/reward/rewardsdk/rewardsdk/5.5.0/rewardsdk-5.5.0.aar))
@@ -62,6 +63,7 @@ SDKのダウンロードリンクになります。
 * バージョン 3.3.1 (XCode 9.3 以上) ([ダウンロード](https://reward.rakuten.co.jp/documentation/sdk/iOS/RakutenRewardSDK_ver3.3.1.zip))
 
 ### Unity Plugin
+* バージョン 1.3.0 (Android X, XCode 12対応) ([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.3.0/RewardSDK-Unity-v1.3.0.unitypackage))
 * バージョン 1.2.0 (Android X, XCode 12対応) ([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.2.0/RewardSDK-Unity-v1.2.0.unitypackage))
 * バージョン 1.1.1 (Android X, XCode 12対応) ([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.1.1/RewardSDK-Unity-1.1.1.unitypackage))
 * バージョン 1.1.0 (Android X, XCode 11対応) ([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.1.0/RewardSDK-Unity-1.1.0.unitypackage))
