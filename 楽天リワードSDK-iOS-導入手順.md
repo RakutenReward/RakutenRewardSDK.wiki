@@ -74,6 +74,7 @@ Objective-C, Objective-C++をご利用の場合は別途Swift用の設定が必�
 | 9.4.1 | 13.2.1 | 5.5 |
 | 9.4.2 | 13.2.1 | 5.5 |
 | 9.4.3 | 13.2.1 | 5.5 |
+| 9.5.0 | 13.2.1 | 5.5 |
 
 3.0.0に関しましては、2018/5/9 に提供を終了いたしました。  
 7.0.0ではSDKの組み込みはiOS 8から可能ですが、SDKの機能はiOS 11以上で有効です
@@ -110,7 +111,7 @@ end
 
 ```
 dependencies: [
-    .package(url: "https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS-SPM.git", .exact("9.4.3")),
+    .package(url: "https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS-SPM.git", .exact("9.5.0")),
 ]
 ```
 
