@@ -1,5 +1,9 @@
 # 楽天リワードSDK Android 更新履歴
 
+## Ver 5.8.0
+### リリース日：2022/09/12
+* * LogAction API を改善
+
 ## Ver 5.7.1
 ### リリース日：2022/08/19
 * * LogAction API を改善
