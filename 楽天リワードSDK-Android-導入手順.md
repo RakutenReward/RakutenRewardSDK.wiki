@@ -250,6 +250,9 @@ SDKはモーダル及びバナーの通知UIを用意しています。
 
 ![Modal Android Notification](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/Modal.jpeg) ![Banner](https://mprewardsdk.blob.core.windows.net/sdk-portal/rewardsdk_doc/Android/Banner.jpeg)
 
+バージョン５.９.０からは広告バナー（小）、 広告バナー（大）の通知UIを用意しています。
+
+![Small Ad Banner](assets/AdBannerSmall.png)     ![Big Ad Banner](assets/AdBannerBig.png)
 
 ### 通知タイプ
 ミッション達成時の通知の方法は4通りあります。
@@ -263,6 +266,8 @@ SDKはモーダル及びバナーの通知UIを用意しています。
 |  バナー  |  SDKが用意したバナーUIが表示されます  |
 |  カスタム  |  開発者側で任意のUIを設定できます  |
 |  通知なし  |  通知UIは表示されません  |
+| 広告バナー（小）| SDKが用意した広告バナーUIを表示する
+| 広告バナー（大） | SDKが用意した広告バナーUIを表示する
 
 ## ポータルボタン
 ポータルボタンはリワードポータルへアクセスするためのボタンです。SDKが用意した
