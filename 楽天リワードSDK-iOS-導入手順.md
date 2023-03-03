@@ -297,7 +297,7 @@ NSInteger unclaimeCount = [[[RakutenReward sharedInstance] getUser] getUnclaimed
 リワードへの導線文言は上記画像のように「楽天リワー ド」と置いてください。
 変更をご希望の際は、別途ご相談ください。
 
-## App Store へのアップロード時の設定について
+## App Store へのアップロード時の設定について (XCFramework をご利用の場合は必要ありません)
 SDK は実機及びシミュレータに対応した、ユニバーサルフレームワークの形式を取っています。
 そのためアプリをアーカイブして iTunes Connect にアップロードする際、
 simulator 用の architecture が 含まれていることによるエラーが発生する場合があります。
