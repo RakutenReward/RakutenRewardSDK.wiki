@@ -21,6 +21,7 @@ Unity Plugin 1.1.1をご利用の場合 XCode 12 以上になります。
 
 |  Pluginバージョン  |  iOS  | Android |
 | ---- | ---- | ---- |
+| 1.4.0 | iOS Xcode 13, iOS 15 | Android X(API 33) |
 | 1.3.0 | iOS Xcode 13, iOS 15 | Android X(API 29) |
 | 1.2.0 | iOS Xcode 12, iOS 14 | Android X(API 29) |
 | 1.1.1  | iOS XCode 12, iOS 14 | Android X(API 29) |
