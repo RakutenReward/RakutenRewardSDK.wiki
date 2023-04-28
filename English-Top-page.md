@@ -5,7 +5,7 @@ We support following platform
 * Unity Plugin 
 
 ## Quick start guide
-1. Register new application from Developer Portal([Developer Portal](https://developer.reward.gl.rakuten.co.jp/main))
+1. Register new application from Developer Portal([Developer Portal](https://developer.reward.rakuten.co.jp/login))
 2. Download SDK from download page([Downloadpage](https://github.com/RakutenReward/RakutenRewardSDK/wiki/Rakuten-Reward-SDK-Download))
 3. Create missions from Developer Portal
 4. Start session with initialization
