@@ -58,6 +58,7 @@ Please download SDK from here.
 
 ### Unity Plugin
 * Version 1.5.0 (Android X, XCode 14) ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.5.0/RewardSDK-Unity-v1.5.0.unitypackage))
+* Version 1.4.0 (Android X, XCode 13) ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.4.0/RewardSDK-Unity-1.4.0.unitypackage))
 * Version 1.3.0 (Android X, XCode 12) ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.3.0/RewardSDK-Unity-v1.3.0.unitypackage))
 * Version 1.2.0 (Android X, XCode 12) ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.2.0/RewardSDK-Unity-v1.2.0.unitypackage))
 * Version 1.1.1 (Android X, XCode 12) ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Unity/releases/download/1.1.1/RewardSDK-Unity-1.1.1.unitypackage))
