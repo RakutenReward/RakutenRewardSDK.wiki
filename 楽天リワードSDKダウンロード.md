@@ -30,6 +30,7 @@ SDKのダウンロードリンクになります。
 * バージョン 2.3 ([ダウンロード](https://reward.rakuten.co.jp/documentation/sdk/Android/rakutenreward-2.3.jar))
 
 ### iOS
+* バージョン 10.1.0 (XCode 14.2)([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/10.1.0/RakutenRewardSDK-10.1.0.framework.zip))([ダウンロード XCFramework](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/10.1.0/RakutenRewardSDK-10.1.0.xcframework.zip))
 * バージョン 10.0.0 (XCode 14.2)([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/10.0.0/RakutenRewardSDK-10.0.0.framework.zip))([ダウンロード XCFramework](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/10.0.0/RakutenRewardSDK-10.0.0.xcframework.zip))
 * バージョン 9.6.1 (XCode 13.3)([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/9.6.1/RakutenRewardSDK-9.6.1.framework.zip))([ダウンロード XCFramework](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/9.6.1/RakutenRewardSDK-9.6.1.xcframework.zip))
 * バージョン 9.6.0 (XCode 13.2.1)([ダウンロード](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/9.6.0/RakutenRewardSDK-9.6.0.framework.zip))([ダウンロード XCFramework](https://github.com/Rakuten-Reward-SDK/Reward-SDK-iOS/releases/download/9.6.0/RakutenRewardSDK-9.6.0.xcframework.zip))
