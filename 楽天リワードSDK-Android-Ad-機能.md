@@ -134,8 +134,8 @@ SDKでは3つのバナータイプとインタースティシャルタイプの�
 | 広告名  | サイズ | クラス名 |
 |---|---|---|
 | バナー(320x50)  |320 x 50| jp.co.rakuten.reward.rewardsdk.ui.ads.layout.RakutenADBannerView  |
-| バナー(320x100) |320 x 100| jp.co.rakuten.reward.rewardsdk.ui.ads.layout.RakutenADBannerView |
-| バナー(300x250) |300 x 250| jp.co.rakuten.reward.rewardsdk.ui.ads.layout.RakutenADBannerView |
+| ~~バナー(320x100)~~ |~~320 x 100~~| ~~jp.co.rakuten.reward.rewardsdk.ui.ads.layout.RakutenADBannerView~~ |
+| ~~バナー(300x250)~~ |~~300 x 250~~| ~~jp.co.rakuten.reward.rewardsdk.ui.ads.layout.RakutenADBannerView~~ |
 | インタースティシャル |全画面| jp.co.rakuten.reward.rewardsdk.ui.ads.layout.RakutenADInterstitial |
 
 ※ RADBannerView というクラスがありますがこちらは非推奨となっています。
