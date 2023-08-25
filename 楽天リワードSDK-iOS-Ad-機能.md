@@ -128,8 +128,8 @@ SDKでは3つのバナータイプとインタースティシャルタイプの�
 | 広告名  | サイズ | クラス名 | 広告タイプ(Swift) | 広告タイプ(Objective-C)|
 |---|---|---|---|---|
 | バナー(320x50)  |320 x 50| RakutenADBannerView | RAdSize.Banner| RAdSizeBanner |
-| バナー(320x100) |320 x 100| RakutenADBannerView | RAdSize.Large | RAdSizeLarge |
-| バナー(300x250) |300 x 250| RakutenADBannerView | RAdSize.Rectangle | RAdSizeRectangle |
+| ~~バナー(320x100)~~|~~320 x 100~~|~~RakutenADBannerView~~ | ~~RAdSize.Large~~ | ~~RAdSizeLarge~~|
+| ~~バナー(300x250)~~ |~~300 x 250~~| ~~RakutenADBannerView~~ | ~~RAdSize.Rectangle~~ | ~~RAdSizeRectangle~~ |
 | インタースティシャル |全画面| RakutenADInterstitial | | |
 
 ## バナータイプの広告を利用する
