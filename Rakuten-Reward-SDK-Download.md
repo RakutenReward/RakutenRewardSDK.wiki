@@ -3,6 +3,7 @@ This page is Reward SDK download link.
 Please download SDK from here.
 
 ### Android
+* Version 5.12.0 ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Android/raw/master/jp/co/rakuten/reward/rewardsdk/rewardsdk/5.12.0/rewardsdk-5.12.0.aar))
 * Version 5.11.0 ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Android/raw/master/jp/co/rakuten/reward/rewardsdk/rewardsdk/5.11.0/rewardsdk-5.11.0.aar))
 * Version 5.10.0 ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Android/raw/master/jp/co/rakuten/reward/rewardsdk/rewardsdk/5.10.0/rewardsdk-5.10.0.aar))
 * Version 5.9.1 ([Download](https://github.com/Rakuten-Reward-SDK/Reward-SDK-Android/raw/master/jp/co/rakuten/reward/rewardsdk/rewardsdk/5.9.1/rewardsdk-5.9.1.aar))
