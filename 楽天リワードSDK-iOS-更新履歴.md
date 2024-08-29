@@ -1,5 +1,9 @@
 # 楽天リワードSDK iOS 更新履歴
 
+## Ver 11.2.0
+### リリース日：2024/08/29
+* Cookie Sync improvement
+
 ## Ver 11.1.0
 ### リリース日：2024/04/01
 * IDFAに関するAPIを取り除く
