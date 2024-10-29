@@ -1,5 +1,12 @@
 # 楽天リワードSDK Android 更新履歴
 
+## Ver 6.0.0
+### リリース日：2024/10/29
+* Android 15のサポート
+* Android Gradle Plugin 8.3.2 にアップデート
+* `openAdPortal()` API　を取り消す
+* バグを修正
+
 ## Ver 5.12.0
 ### リリース日：2023/11/02
 * Android 14のサポート
