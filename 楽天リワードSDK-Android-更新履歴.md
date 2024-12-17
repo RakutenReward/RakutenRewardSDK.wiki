@@ -1,5 +1,9 @@
 # 楽天リワードSDK Android 更新履歴
 
+## Ver 6.1.0
+### リリース日：2024/12/17
+* 新しいLog Action APIを追加　[詳細](https://github.com/RakutenReward/RakutenRewardSDK/wiki/%E6%A5%BD%E5%A4%A9%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89SDK-Android-%E6%A9%9F%E8%83%BD%E8%A9%B3%E7%B4%B0#log-action-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+
 ## Ver 6.0.0
 ### リリース日：2024/10/29
 * Android 15のサポート
