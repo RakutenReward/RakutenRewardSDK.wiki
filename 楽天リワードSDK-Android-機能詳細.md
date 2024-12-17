@@ -217,7 +217,34 @@ public void onUnclaimedAchievement(MissionAchievementData missionAchievementData
         }
     }      
 }
+``` 
+
+# Log Action について
+バージョン6.1.0以降、新しいLogAction APIが追加されました。このAPIは、成功または失敗のコールバックをリッスンできます。
+```java
+            RakutenReward.getInstance().logAction("<actioncode>", new RakutenRewardApiListener() {
+                @Override
+                public void onSuccess() {
+                   // log action 成功
+                }
+
+                @Override
+                public void onError(RakutenRewardApiError error) {
+                   // log action 失敗
+                }
+            });
 ```
+APIが失敗した場合、エラーコードが返されます。
+
+| RakutenRewardApiError | 説明 |  
+| --- | --- | 
+| INVALID_ACTION_CODE | 提供されたアクションコードが無効です |  
+| INVALID_APP_CODE | 提供された`appCode`が無効です | 
+| MISSION_REACHED_CAP | ミッションはすでに上限に達しています | 
+| SDK_FEATURE_DISABLED | Reward SDKの機能が無効になっています | 
+| UNEXPECTED_ERROR | 予期しないエラーが発生しました | 
+| USER_NOT_CONSENT | ユーザーがまだ同意を提供していません | 
+
 # 広告ポータルの実装
 こちらの機能はSDKバージョン5.3.0以降になります。  
 
