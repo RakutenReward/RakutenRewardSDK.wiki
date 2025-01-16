@@ -210,6 +210,13 @@ RakutenReward.sharedInstance.logAction(actionCode: "actionCode", isQueueEnabled:
 [RakutenReward.sharedInstance logActionWithActionCode:@"actionCode" isQueueEnabled:true];
 ```
 
+#### Swift + Callback
+```
+RakutenReward.sharedInstance.logAction(actionCode: "actionCode") { logActionCallback in
+    
+}
+```
+
 ### 通知UI
 ユーザがアクションを実行してミッションが達成されると、通知 UI が表示されます。 
 SDK は モーダル及びバナーの通知 UI を用意しています。
