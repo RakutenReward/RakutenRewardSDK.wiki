@@ -1,5 +1,10 @@
 # 楽天リワードSDK iOS 更新履歴
 
+## Ver 12.0.0
+### リリース日：2025/01/16
+* Xcode 16.0
+* New log action API with callback
+
 ## Ver 11.2.0
 ### リリース日：2024/08/29
 * Cookie Sync improvement
