@@ -66,7 +66,7 @@ build.gradleに以下の記述をすることでバージョンの管理が可�
 
 ```
 repositories { 
-     maven { url "https://raw.github.com/Rakuten-Reward-SDK/Reward-SDK-Android/master" }
+     maven { url "https://raw.githubusercontent.com/Rakuten-Reward-SDK/Reward-SDK-Android/master" }
 }
 
 dependencies {
